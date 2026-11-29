@@ -8,6 +8,12 @@ Don't read this as serious research but as a form of thinking out loud. At best 
 
 I just want to understand, and while doing so I did do accumulate some understanding. However, it is impossible to explain and can only be pointed at, and on top of this I'm very slow at writing it up. Therefore, this repo is a way to get some of the notes around this out early using AI, so that potential readers don't have to stay in ignorance for long. I don't claim anything with certainty, I don't need attention, I just don't want this stuff to just rot on my mind and hard drive any longer. Have fun.
 
+## Pause
+
+The problem with using AI for this is that it tries to reduce everything to known results and thereby throwing away anything that is interesting. Too many steps of inference needed.
+
+I guess I have to write it by myself after all.
+
 ## What is this?
 
 Named after [Rob Burbea's approach](https://hermesamara.org/teachings/ways-of-looking) to spiritual insight, this is a radical exercise in taking different perspectives and letting go of clinging to any of them.
