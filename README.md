@@ -42,7 +42,7 @@ Truth cannot be defined from the inside. The deepest truth will forever be undef
 
 - `articles/` written by me, the human behind this project (called "the author" in the AI-written texts). Some of them can already be found at [hiveism.substack.com](https://hiveism.substack.com/).
 - `notes/` holds working notes, written mostly with AI assistance and read and revised by the author before they are committed.
-- [[map]] gives the overall picture, with links into the notes.
+- [[outline]] gives the overall picture, with links into the notes.
 - [[roadmap]] collects the open threads.
 
 The notes link to each other with Obsidian-style wikilinks such as `[[map]]`. Obsidian follows them; GitHub shows them as plain text.
@@ -52,6 +52,12 @@ The notes link to each other with Obsidian-style wikilinks such as `[[map]]`. Ob
 Translating between ways of looking means finding agreement. The limitations of this are related to the impossibility results in social choice theory. The project [contextuality-voting-paradox](https://github.com/CasimirKaPazi/contextuality-voting-paradox) explores this connection, as well as good ways to find good agreements regardless.
 
 Ultimately, both projects are about alignment.
+
+## AI use
+
+Everything in `notes/`, as well as [[outline]] is written by AI (Claude) based on my input. I read and revise it to be in line with what I try to say. I don't check the details, calculations and references, so these might be wrong. The notes therefore carry no separate AI label.
+
+Everything in `articles/` is written by me, with AI for proof reading and smaller corrections.
 
 ## Licence
 
