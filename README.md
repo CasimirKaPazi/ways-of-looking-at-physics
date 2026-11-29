@@ -55,9 +55,9 @@ Ultimately, both projects are about alignment.
 
 ## AI use
 
-Everything in `notes/`, as well as [[outline]] is written by AI (Claude) based on my input. I read and revise it to be in line with what I try to say. I don't check the details, calculations and references, so these might be wrong. The notes therefore carry no separate AI label.
+Everything in `notes/`, as well as [[outline]] is written by AI (Claude) based on my input, or co-written or reformulations of my writing by AI. I read and revise it to be in line with what I try to say. I don't check the details, calculations and references, so these might be wrong. The notes therefore carry no separate AI label.
 
-Everything in `articles/` is written by me, with AI for proof reading and smaller corrections.
+Everything in `articles/` is written by me, with AI for proof reading and smaller corrections, unless otherwise stated.
 
 ## Licence
 
