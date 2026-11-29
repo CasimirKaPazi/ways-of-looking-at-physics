@@ -96,4 +96,4 @@ One connection is known. The time that perspectives share, ordinary translation,
 
 ## Notes off this line
 
-Some notes look at the same material from another side and are not steps on this line: [[strange-loop]] and [[horizons]] on points of rest and boundaries, [[scale]] on a perspective setting its own unit, [[computation]] on a point of rest reached only in the limit, [[reading-bost-connes]] on a worked model in which sharp properties appear as resolution increases, [[higgs]], and [[correspondence-table]].
+Some notes look at the same material from another side and are not steps on this line: [[strange-loop]] and [[horizons]] on points of rest and boundaries, [[scale]] on a perspective setting its own unit, [[computation]] on a point of rest reached only in the limit, [[higgs]], and [[correspondence-table]].
