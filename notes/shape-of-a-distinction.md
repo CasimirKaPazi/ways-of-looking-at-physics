@@ -130,25 +130,14 @@ A concrete instance: in string theory, the interaction point at which a worldshe
 
 ## A state is a degree of relation
 
-The claim that a perspective *is* its relations, with no substrate beneath and no bearer behind, has a developed mathematical form. It is worth going through slowly, because the technical vocabulary is doing real work and the terms are not self-explanatory.
+The claim that a perspective *is* its relations, with no substrate beneath and no bearer behind, has a developed mathematical form in the algebraic formulation of quantum theory. What is basic there is the collection of questions one can put to a system, the observables, with the ways they combine. A **state** is a rule that assigns to each question a number, the degree to which the system answers it. The point to hold is that a state is nothing but this assignment. It is not a thing that possesses degrees of relation.
 
-Start with what can be asked. An **observable** is a question one could put to a system: a measurable quantity, a property that could be interrogated. Observables can be combined: added, scaled, multiplied one after another. The collection of all observables of a system, together with these operations, forms an **algebra**. A **C\*-algebra** is such an algebra with two further pieces of structure: an involution, which pairs each observable with a formal adjoint, and a norm measuring size, satisfying a compatibility condition that ties the two together. Nothing about this presupposes a space; it is a description of what can be asked and how the questions compose.
+Four results carry the connection to this note.
 
-A **state** is then a rule assigning to each observable a number, the degree to which the system answers that question. Technically it is a positive normalised linear functional: *linear* because it respects the combination of observables, *positive* because questions of the form "how large is this squared quantity" never receive negative answers, *normalised* because the trivial question receives the answer one. The point to hold is that a state is *nothing but* this assignment. It is not a thing that possesses degrees of relation; it is the assignment of degrees.
-
-Three results give this formulation its weight.
-
-**Gelfand duality** shows that a commutative C\*-algebra, one where the order of asking does not matter, is exactly equivalent to a topological space, and the space can be reconstructed from the algebra. So the space is *recovered*, not presupposed. When the algebra is non-commutative, where the order of asking changes the answer, the reconstruction has no space to yield: there is no underlying set of points at all. Non-commutative geometry is the study of what remains when the algebra is kept and the points are not available.
-
-The **GNS construction** (after Gelfand, Naimark and Segal) takes a single state and builds from it a Hilbert space, a space of possible configurations, in which that state appears as a *cyclic vector*, meaning that acting on it with the observables generates the whole space. The perspective generates its own arena rather than being placed inside a pre-existing one. This is the formal counterpart of the claim that a boundary does not sit in a space but is what a space is recovered from.
-
-The third result concerns **von Neumann algebras**, which are C\*-algebras closed under an additional limiting operation, and among these the **factors**, which are the indecomposable ones, those that cannot be split into independent parts. Factors were classified by Murray and von Neumann into types, and the distinguishing question is whether there exist *minimal projections*: sharpest possible yes-or-no properties, questions that cannot be refined further. Type I factors have them, and ordinary quantum mechanics of a single system lives there. The local algebras of quantum field theory (the observables confined to a bounded region of spacetime) are **type III₁ factors**, which have no minimal projections and no pure normal states at all.
-
-That last point deserves emphasis, because it is where this section connects to the argument of the note. In a type III₁ setting there is no sharpest possible property localised in a region, not even in principle. Everything is entangled with the exterior; no state restricted to a region is ever a state of that region alone. That exact, zero-extent, fully definite events cannot exist is therefore not an interpretive preference here. It is a structural classification of local observable algebras.
-
-In quantum field theory the type of a local algebra never changes, so that theory cannot show sharp properties appearing. A worked case in which they do is the system of Bost and Connes, built from the rational numbers and multiplication by whole numbers. At high temperature it has a single equilibrium state, of type III₁. Below a transition it has many, of type I, and these do have sharpest properties. They are all alike, and the symmetry of the system takes any one of them to any other in exactly one way, so choosing one is choosing a base point that no rule can prefer. The comparison has limits. The temperature is set from outside, nothing in the system has a perspective, and it is a model of arithmetic and not of observation.
-
-Time can be extracted rather than assumed. **Tomita-Takesaki modular theory** shows that a state on a von Neumann algebra canonically determines a one-parameter group of automorphisms, a family of transformations of the algebra into itself, labelled by a real parameter, composing as a flow. Nothing was added to produce it; the flow is generated by the state together with the algebra. The **thermal time hypothesis** of Connes and Rovelli proposes reading this flow as time itself. The flow is canonical up to inner automorphism, that is, up to a change that elements of the algebra can themselves produce, so different states give the same flow up to such a change. This holds for every von Neumann algebra (Connes). What is special in type III₁ is that the flow can never be removed in this way: no choice of state makes it trivial. Time comes out of the state, and is not the container the state sits in. [[inner-time]] follows this up for an observer with a horizon.
+- **The space is recovered.** When the order of asking does not matter, the algebra of questions is equivalent to a space, and the space can be reconstructed from it (Gelfand duality). When the order matters, there is no underlying set of points at all.
+- **A state generates its own arena.** From one state alone one can build the space of configurations in which it lives (the construction of Gelfand, Naimark and Segal). The perspective is not placed inside a pre-existing arena.
+- **No sharpest property.** In quantum field theory, the observables confined to a bounded region of spacetime form an algebra of a kind that has no sharpest yes-or-no properties and no pure states (type III₁ in the classification of Murray and von Neumann). Everything in the region is entangled with the exterior. That exact, fully definite events cannot exist is here a structural fact and not an interpretive preference. A worked case in which sharp properties do appear is the system of Bost and Connes: above a transition temperature it has one equilibrium state of this kind, and below it many states with sharpest properties, all alike, so that choosing one is choosing a base point no rule can prefer. The temperature there is set from outside, and it is a model of arithmetic, not of observation.
+- **Time from the state.** A state on such an algebra determines a flow of the algebra into itself, with nothing added (Tomita and Takesaki), and Connes and Rovelli propose reading this flow as time. Different states give the same flow up to a change that the algebra can itself produce (Connes), and for the algebras of quantum field theory the flow can never be removed in this way.
 
 Note finally what this formulation does *not* require. The state assigns exact numbers, but this is identity, not knowledge: a state does not model itself. The regress that would threaten a self-knowing perspective is blocked by a difference of level: the state is a functional *on* the algebra, one type up from the observables it evaluates. Nothing is left over to be uncertain with.
 
@@ -193,16 +182,12 @@ One caution on a frequently used image. The question "can one hear the shape of 
 - Abramsky, S. and Brandenburger, A. (2011). The sheaf-theoretic structure of non-locality and contextuality. *New Journal of Physics* 13(11), 113036.
 - Abramsky, S., Mansfield, S. and Soares Barbosa, R. (2012). The cohomology of non-locality and contextuality. In B. Jacobs et al. (eds.), *QPL 2011*, EPTCS, 1-14.
 - Abramsky, S., Soares Barbosa, R., Kishida, K., Lal, R. and Mansfield, S. (2015). Contextuality, cohomology and paradox. In S. Kreutzer (ed.), *CSL 2015*, LIPIcs, 211-228.
-- Abramsky, S. (2017). Contextuality: at the borders of paradox. In E. Landry (ed.), *Categories for the Working Philosopher*, Oxford University Press, 262-285. Also arXiv:2011.04899.
-- Abramsky, S. and Carù, G. (2019). Non-locality, contextuality and valuation algebras: a general theory of disagreement. *Philosophical Transactions of the Royal Society A* 377(2157), 20190036.
-- Abramsky, S. (2020). Classical logic, classical probability, and quantum mechanics. arXiv:2010.13326.
 - Kishida, K. (2023). Gödel, Escher, Bell: contextual semantics of logical paradoxes. In A. Palmigiano and M. Sadrzadeh (eds.), *Samson Abramsky on Logic and Structure in Computer Science and Beyond*, Outstanding Contributions to Logic vol. 25, Springer, 531-572.
 
 **Diagonal arguments and self-reference**
 
 - Lawvere, F. W. (1969). Diagonal arguments and Cartesian closed categories. *Lecture Notes in Mathematics* 92, 134-145.
 - Yanofsky, N. (2003). A universal approach to self-referential paradoxes, incompleteness and fixed points. *Bulletin of Symbolic Logic* 9(3), 362-386.
-- Abramsky, S. and Zvesper, J. (2012). From Lawvere to Brandenburger-Keisler: interactive forms of diagonalization and self-reference. arXiv:1006.0992.
 
 **Groundlessness and foundations**
 
@@ -215,7 +200,6 @@ One caution on a frequently used image. The question "can one hear the shape of 
 - Gelfand, I. and Naimark, M. (1943). On the imbedding of normed rings into the ring of operators in Hilbert space. *Mat. Sbornik* 12, 197-213.
 - Murray, F. J. and von Neumann, J. (1936). On rings of operators. *Annals of Mathematics* 37(1), 116-229.
 - Reeh, H. and Schlieder, S. (1961). Bemerkungen zur Unitäräquivalenz von Lorentzinvarianten Feldern. *Nuovo Cimento* 22, 1051-1068.
-- Haag, R. (1996). *Local Quantum Physics: Fields, Particles, Algebras*, 2nd ed. Springer. (Standard reference for the type III₁ classification of local algebras.)
 - Bost, J.-B. and Connes, A. (1995). Hecke algebras, type III factors and phase transitions with spontaneous symmetry breaking in number theory. *Selecta Mathematica* 1, 411-457.
 - Connes, A. (1973). Une classification des facteurs de type III. *Annales scientifiques de l'École Normale Supérieure* 6, 133-252.
 - Connes, A. and Rovelli, C. (1994). Von Neumann algebra automorphisms and time-thermodynamics relation in general covariant quantum theories. *Classical and Quantum Gravity* 11, 2899-2917.

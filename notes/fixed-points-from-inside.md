@@ -32,7 +32,7 @@ Two things follow. The three kinds are obtained without any appeal to curvature.
 
 One coordinate on the cylinder carries both directions: its real part is the time of the flow and its imaginary part is the angle around the hole. Time and phase appear as the two perpendicular parts of a single quantity.
 
-[[inner-time|Inner-time]] asks which of the three kinds is time for an observer. Known theorems give the first kind for an observer with a horizon, the circumference of the cylinder as the inverse temperature, and the third kind as the difference of two flows of the first kind that share one end.
+Which of the three kinds is time for an observer has an answer in known theorems of quantum field theory. For an observer with a horizon it is the first kind (Bisognano and Wichmann), with the circumference of the cylinder as the inverse temperature. The third kind, ordinary translation, is the difference of two flows of the first kind that share one end (Borchers; Wiesbrock).
 
 ## A fixed point below is a loop above
 
