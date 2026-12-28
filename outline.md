@@ -6,7 +6,7 @@ This is not to be taken as a theory of its own. Several theories can describe th
 
 ## The paradox
 
-The line can start with the paradox. A consistent description of a world that contains the describer has to include a description of itself, and that cannot be completed. The simplest case is the Liar, "this sentence is false". Every single step around it is consistent: if it is true it is false, and if it is false it is true. The trouble lies in the loop as a whole, which cannot be contracted to one value at one moment. One can break the loop by taking a side, or leave the sentence out. Either way, a view that is consistent is partial. It holds because something is left outside it.
+The line can start with the paradox. A consistent description of a world that contains the describer has to include a description of itself, and that cannot be completed. The simplest case is the Liar, "this sentence is false". Every single step around it is consistent: if it is true it is false, and if it is false it is true. The trouble lies in the loop as a whole, which cannot be contracted to one value at one moment. One can break the loop by taking a side, or leave the sentence out. Either way, a view that is consistent is partial. It holds because something is left outside it. For a single model that claims to be universal, one exact form of this is worked out in [[what-a-model-can-claim]].
 
 The paradox is not a ground to stand on. It is a limit. A limit can still do work: it can stand in where a foundation would be, so that axioms are justified as what remains possible without being held as finally true. A theory built this way knows where it stops. The theorems of Gödel and Lawvere are how the same limit appears inside logic and category theory.
 
