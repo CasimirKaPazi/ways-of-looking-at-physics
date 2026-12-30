@@ -67,4 +67,4 @@ Everything in `articles/` is written by me, with AI for proof reading and smalle
 
 ## Licence
 
-Text is licensed under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
+Text is licensed under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Code, which is everything in `lean/` and `scripts/`, is licensed under the [Apache License 2.0](LICENSE).
