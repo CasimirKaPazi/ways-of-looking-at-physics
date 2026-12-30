@@ -147,6 +147,14 @@ For triality there is a further reason. When a direction w acts on a relation an
 
 *Reading.* With the three roles taken, triality has nothing left over for the generations. In this setting their question is how three views can share the place they look from, and not only what they look at.
 
+## Three ends, and three roles
+
+**Three ends.** Where three relations meet, the same condition can be asked of three ends. If the three share ℂ, their phases only have to cancel together. This is the conservation of charge where three particles meet. If they share ℍ, only signs are left, because a quaternion can be handed on from one end to another but not divided among three. So the condition brings nothing new for three ends. What it takes for three relations to fit together at all is the subject of [[how-much-can-be-glued]].
+
+**Three roles.** When w acts on ψ and gives wψ, an element of A can stand in each of the three places. So far it stood in the first, as a direction, and a hidden rotation leaves the directions in A alone. Now let it also leave alone the elements of A in the other two places. Then the number 1 does not move, so λ = 1, and by the theorem what is still hidden is what respects A₁ and A₂. For ℍ and ℂ this is the weak force and colour, and nothing has to be asked about what the two ends share. Hypercharge is hidden only as long as each end is seen in the first role alone.
+
+All of this fits into one algebra. The rotations of both ends and the three sets of 64 relations together form the Lie algebra E₈ (Barton and Sudbery 2003). In it, what ℍ and ℂ see in all three roles is su(4,2), which has 35 dimensions. Fifteen of them are the symmetries of light cones in three dimensions of space and one of time, and four more commute with these fifteen. Hypercharge is one of the four. What commutes with everything that is seen is the weak force and colour, and what commutes with these two is everything that is seen. So seen and hidden determine each other, and the same holds for all other pairs of algebras *(computed)*. Several of these pairs are listed in Manogue, Dray and Wilson (2022), and SU(4,2) beside colour is also found in Wilson (2024).
+
 ## Relation to other work
 
 Most of the pieces are known. Colour as the automorphisms that respect ℂ goes back to Günaydin and Gürsey (1973). The weak force as the automorphisms that respect ℍ is found in Manogue, Dray and Wilson (2022), as part of a larger construction in E₈. Krasnov (2022) describes one generation with its spin as a product of two copies of the octonions, one of them split, with the Lorentz group beside the group of Pati and Salam. The rule that two algebras give a spacetime with one dimension for each imaginary unit is also there. Todorov (2023) proves that the group of the Standard Model is the part of the Pati-Salam group that leaves the right-handed neutrino in place. For ℍ and ℂ the theorem above is this statement, with the neutrino as the projection onto what the two ends share.
@@ -163,7 +171,7 @@ In the papers that were read there was no statement for two arbitrary algebras, 
 
 ## What is open
 
-- Why a relation of the octonions to themselves, and why ℍ at one end and ℂ at the other. The table of pairs shows what other choices see. It does not say why this one.
+- Why a relation of the octonions to themselves, and why ℍ at one end and ℂ at the other. The table of pairs shows what other choices see. It does not say why this one. A guess is in [[how-much-can-be-glued]].
 - The six directions outside ℂ at the second end. They are to the second end what the four directions of the Higgs field are to the first, but they carry colour. If one of them were marked, colour would be broken. Why only the first end has a marked direction is not explained.
 - Masses, the strengths of the forces, and any dynamics. If the forces are taken to be equally strong, the squared sine of the weak mixing angle is 3/8 when all relations are counted, the value known from unified theories, and 1/4 when only the leptons are counted. The measured value is about 0.23.
 - The three generations.
@@ -173,7 +181,7 @@ In the papers that were read there was no statement for two arbitrary algebras, 
 
 The theorem is proved above. What rests on computation is recomputed by the script `scripts/hidden_from_below.py`, with whole numbers and fractions, so that nothing depends on rounding. It needs only Python and runs in a few seconds. It covers the size of the hidden rotations; the rotations and boosts in 3 + 1 dimensions and the handedness of the two halves; the theorem for infinitesimal rotations, for every row of the table of pairs and for two copies of ℍ that share a ℂ; the parts of the group for ℍ and ℂ; the hypercharges and electric charges; the turning of ℂ out of ℍ; the products between the ends; the size of the algebra ℂ ⊕ ℍ ⊕ M₃(ℂ); the Higgs doublet; the two values of the mixing angle; and the statements about triality and the sedenions, except for one.
 
-Two statements are not in the script. That exactly six elements do nothing, and that two of the three sets related by triality are a generation and its mirror image, were worked out by hand and confirmed numerically.
+Three statements are not in the script. That exactly six elements do nothing, and that two of the three sets related by triality are a generation and its mirror image, were worked out by hand and confirmed numerically. The statements about E₈ were only computed numerically.
 
 Twelve errors were put into copies of the script on purpose, one at a time, and the checks noticed each of them.
 
@@ -182,6 +190,7 @@ Twelve errors were put into copies of the script on purpose, one at a time, and 
 *How far each was read is noted. "Not read" means cited for a well-known result.*
 
 - Baez, J. and Huerta, J. (2010). The algebra of grand unified theories. *Bulletin of the American Mathematical Society* 47, 483-552. [doi:10.1090/S0273-0979-10-01294-2](https://doi.org/10.1090/S0273-0979-10-01294-2). Not read. For the six elements that do nothing.
+- Barton, C. H. and Sudbery, A. (2003). Magic squares and matrix models of Lie algebras. *Advances in Mathematics* 180, 596-647. [doi:10.1016/S0001-8708(03)00015-X](https://doi.org/10.1016/S0001-8708%2803%2900015-X). Not read.
 - Chamseddine, A. H. and Connes, A. (2008). Why the Standard Model. *Journal of Geometry and Physics* 58, 38-47. [doi:10.1016/j.geomphys.2007.09.011](https://doi.org/10.1016/j.geomphys.2007.09.011). Not read in full, only the sections on the algebra.
 - Furey, N. (2023). An algebraic roadmap of particle theories, part III: Intersections. [arXiv:2312.14207](https://arxiv.org/abs/2312.14207). Read.
 - Furey, N. (2026). Standard model symmetries and the nested embeddings of ℝ ⊂ ℂ ⊂ ℍ ⊂ 𝕆. *Physics Letters B* 882, 141078. [doi:10.1016/j.physletb.2026.141078](https://doi.org/10.1016/j.physletb.2026.141078). Read, as [arXiv:2607.18450](https://arxiv.org/abs/2607.18450).
@@ -191,3 +200,4 @@ Twelve errors were put into copies of the script on purpose, one at a time, and 
 - Manogue, C. A., Dray, T. and Wilson, R. A. (2022). Octions: An E₈ description of the Standard Model. *Journal of Mathematical Physics* 63, 081703. [doi:10.1063/5.0095484](https://doi.org/10.1063/5.0095484). Not read in full.
 - Pati, J. C. and Salam, A. (1974). Lepton number as the fourth "color". *Physical Review D* 10, 275-289. [doi:10.1103/PhysRevD.10.275](https://doi.org/10.1103/PhysRevD.10.275). Not read.
 - Todorov, I. (2023). Octonion internal space algebra for the Standard Model. *Universe* 9, 222. [doi:10.3390/universe9050222](https://doi.org/10.3390/universe9050222). Not read in full.
+- Wilson, R. A. (2024). Uniqueness of an E₈ model of elementary particles. [arXiv:2407.18279](https://arxiv.org/abs/2407.18279). Not read in full.

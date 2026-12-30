@@ -3,7 +3,7 @@ Hidden from below: exact checks
 ===============================
 
 Companion to the note "Hidden from Below". The statements of the note that rest on a
-computation are recomputed here, except for two that the note names. All numbers are
+computation are recomputed here, except for three that the note names. All numbers are
 whole numbers or fractions, so zero means exactly zero and not a small rounding error.
 
 Nothing has to be installed. Run it with
