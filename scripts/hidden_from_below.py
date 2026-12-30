@@ -17,8 +17,9 @@ How things are written down
 * An octonion is a list of 8 numbers, the coefficients of 1, i, j, k, l, il, jl, kl.
   The first four are the quaternions H, the first two the complex numbers C.
 * A linear map from octonions to octonions is an 8 x 8 table (list of rows).
-* LEFT[u] is the map "multiply from the left by the unit number u".
-* A relation psi is such a map. The first end acts as  a psi,  the second as  psi b.
+* LEFT[u] is the map "multiply from the left by the unit number u", a step by a relation.
+* A relation psi between two perspectives is a linear map from the octonions of the one to those
+  of the other. The first end acts as  a psi,  the second as  psi b.
   The infinitesimal change made by a pair (a, b) is therefore  a psi - psi b.
 """
 
@@ -292,6 +293,44 @@ def check_octonions():
     check("i(j(k x)) is -x on H and +x outside H, which tells the two halves apart",
           triple == [[(-1 if r in QUATERNIONS else 1) * int(r == c) for c in range(8)]
                      for r in range(8)])
+
+
+# ---------------------------------------------------------------------------
+# 1b. Chains of steps
+# ---------------------------------------------------------------------------
+
+def part_that_is_no_step(table):
+    """What is left of a map if its best approximation by a single step is taken away."""
+    coefficients = [Fraction(sum(x * y for x, y in zip(flat(table), flat(step))), 8)
+                    for step in LEFT]
+    return plus(table, combination(coefficients, LEFT), -1)
+
+
+def check_chains():
+    print("\n1b. Chains of steps")
+    for name, algebra in (("R", REALS), ("C", COMPLEX), ("H", QUATERNIONS), ("O", OCTONIONS)):
+        size = len(algebra)
+        steps = [left_multiplication(unit(u, size)) for u in range(size)]
+        reached, chains = [], steps
+        for _ in range(3):
+            reached.append(rank([flat(chain) for chain in chains]))
+            chains = [times(step, chain) for step in steps for chain in chains]
+        expected = [8, 29, 64] if name == "O" else [size] * 3
+        check(f"with relations in {name}, chains of one, two and three steps span "
+              f"{reached[0]}, {reached[1]} and {reached[2]} dimensions", reached == expected)
+    rotations = []
+    for p, q in combinations(range(8), 2):
+        table = zero()
+        table[p][q], table[q][p] = 1, -1
+        rotations.append(table)
+    leftover = [sum((flat(part_that_is_no_step(commutator(a, step))) for step in LEFT), [])
+                for a in rotations]
+    size = len(rotations) - rank(leftover)
+    check(f"rotations after which a step is still a step: dimension {size}, as Spin(7)", size == 21)
+    check("they are the products of two units, the hidden rotations of R",
+          all(is_zero(part_that_is_no_step(commutator(a, step)))
+              for a in hidden_rotations(REALS) for step in LEFT)
+          and rank([flat(a) for a in hidden_rotations(REALS)]) == 21)
 
 
 # ---------------------------------------------------------------------------
@@ -704,11 +743,83 @@ def check_finite_algebra():
 
 
 # ---------------------------------------------------------------------------
-# 9 and 10. Mass, the Higgs directions and electric charge
+# 9 and 10. The two halves, what connects them, and electric charge
 # ---------------------------------------------------------------------------
 
+def relation_between(x, y):
+    """
+    The relation of the perspective reached by the step x to the one reached by y, if all
+    triangles close that the common starting point takes part in. Lengths are not divided out.
+    """
+    return doubled_product(conjugate(x), y)
+
+
+def check_two_patches():
+    print("\n9. The two halves of the first end")
+    random.seed(4)
+    in_h = first_closes = reversed_closes = turning_unnoticed = turning_noticed = True
+    given_order_fails = False
+    turn = [Fraction(entry, 2) for entry in (1, 1, 1, 1)]                 # a quaternion of length one
+    for _ in range(50):
+        a, b, c = ([random.randint(-5, 5) for _ in range(4)] for _ in range(3))
+        first = [q + [0] * 4 for q in (a, b, c)]                          # steps inside H
+        second = [[0] * 4 + q for q in (a, b, c)]                         # steps outside H
+        turned = [[0] * 4 + doubled_product(turn, q) for q in (a, b, c)]
+        length = sum(entry * entry for entry in b)                        # squared, of the middle step
+
+        def way_through_the_middle(patch, in_order):
+            one, two = relation_between(patch[0], patch[1]), relation_between(patch[1], patch[2])
+            return doubled_product(one, two) if in_order else doubled_product(two, one)
+
+        def direct(patch):
+            return [length * entry for entry in relation_between(patch[0], patch[2])]
+
+        in_h &= not any(relation_between(second[0], second[1])[4:])
+        first_closes &= way_through_the_middle(first, True) == direct(first)
+        reversed_closes &= way_through_the_middle(second, False) == direct(second)
+        given_order_fails |= way_through_the_middle(second, True) != direct(second)
+        turning_unnoticed &= relation_between(turned[0], turned[1]) == relation_between(second[0], second[1])
+        turning_noticed &= (relation_between(first[0], turned[1]) != relation_between(first[0], second[1])
+                            or not any(a) or not any(b))
+    check("perspectives reached by steps outside H are related to each other by quaternions", in_h)
+    sides = all(doubled_product(p + [0] * 4, q + [0] * 4) == doubled_product(p, q) + [0] * 4
+                and doubled_product(p + [0] * 4, [0] * 4 + q) == [0] * 4 + doubled_product(q, p)
+                for p in (unit(n, 4) for n in range(4)) for q in (unit(n, 4) for n in range(4)))
+    check("a step in H multiplies x from the left and in y l the quaternion y from the right", sides)
+    check("triangles close in the first patch, and in the second with the order of the steps reversed",
+          first_closes and reversed_closes and given_order_fails)
+    check("turning the second patch as a whole changes no relation inside it, but those between the "
+          "patches", turning_unnoticed and turning_noticed)
+
+    # maps from H to the four directions outside that commute with the rotations of space
+    rotations = [times(LEFT[2], LEFT[3]), times(LEFT[3], LEFT[1]), times(LEFT[1], LEFT[2])]
+    entries = []
+    for row, column in product(range(4, 8), range(4)):
+        table = zero()
+        table[row][column] = 1
+        entries.append(table)
+    noticed = [sum((flat(commutator(table, turn_of_space)) for turn_of_space in rotations), [])
+               for table in entries]
+    scalars = [combination(solution, entries)
+               for solution in solutions(transposed(noticed), len(entries))]
+    steps = [times(LEFT[h], projection_onto(QUATERNIONS)) for h in units_outside(QUATERNIONS)]
+    check("the maps from one half to the other that no rotation changes are the four steps outside H",
+          len(scalars) == 4 and rank([flat(m) for m in scalars + steps]) == 4)
+
+    # P is the right-handed neutrino, and phi P a left-handed lepton
+    neutrino = projection_onto(COMPLEX)
+    leptons = {h: times(LEFT[h], neutrino) for h in units_outside(QUATERNIONS)}
+    behaves_alike = all(
+        plus(times(a, leptons[h]), times(leptons[h], b), -1)
+        == times(commutator(a, LEFT[h]), neutrino)
+        for a, b in compatible_pairs(QUATERNIONS, COMPLEX, COMPLEX) for h in leptons)
+    check("the four steps outside H make four left-handed leptons from P, and these behave under the "
+          "group exactly as the steps do",
+          rank([flat(lepton) for lepton in leptons.values()]) == 4 and behaves_alike)
+
+
 def check_mass():
-    print("\n9. The four directions outside H")
+    print("\n9b. The four directions outside H")
     outside_h = units_outside(QUATERNIONS)
     inside, outside = projection_onto(QUATERNIONS), projection_onto(outside_h)
     check("a unit outside H exchanges the two halves of the first end, so it flips handedness",
@@ -718,6 +829,28 @@ def check_mass():
     table = left_multiplication(w)
     check("for w = momentum in Im H + Higgs outside H:  w (w x) = -(|p|^2 + |phi|^2) x",
           times(table, table) == scaled(-sum(entry * entry for entry in w), identity()))
+
+    def common_solutions(first_step, second_step):
+        """The number of dimensions of all psi with  first_step psi = psi second_step."""
+        at_first, at_second = left_multiplication(first_step), left_multiplication(second_step)
+        rows = []
+        for row, column in product(range(8), repeat=2):
+            equation = [0] * 64
+            for n in range(8):
+                equation[8 * n + column] += at_first[row][n]
+                equation[8 * row + n] -= at_second[n][column]
+            rows.append(equation)
+        return 64 - rank(rows)
+
+    # p = 2i, phi = 2l + il, so |p|^2 + |phi|^2 = 9; at the second end E i with E = 3, or
+    # E = 1 and chi = 2j + 2k with |chi|^2 = 8
+    p_and_phi = [0, 2, 0, 0, 2, 1, 0, 0]
+    check("(p + phi) psi = psi (E i + chi) has solutions for E^2 = |p|^2 + |phi|^2 - |chi|^2",
+          common_solutions(p_and_phi, [0, 3, 0, 0, 0, 0, 0, 0]) == 32
+          and common_solutions(p_and_phi, [0, 1, 2, 2, 0, 0, 0, 0]) == 32)
+    check("and none for another E",
+          common_solutions(p_and_phi, [0, 2, 0, 0, 0, 0, 0, 0]) == 0
+          and common_solutions(p_and_phi, [0, 3, 2, 2, 0, 0, 0, 0]) == 0)
 
     def turned(a, h):
         """Coefficients of the commutator [a, h] in terms of the four units outside H."""
@@ -903,6 +1036,7 @@ def check_generations():
 
 if __name__ == "__main__":
     check_octonions()
+    check_chains()
     check_hidden_rotations()
     check_lorentz_group()
     check_theorem()
@@ -910,6 +1044,7 @@ if __name__ == "__main__":
     check_turning_the_complex_numbers()
     check_mixed_products()
     check_finite_algebra()
+    check_two_patches()
     check_mass()
     check_electric_charge()
     check_generations()
