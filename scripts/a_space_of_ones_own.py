@@ -102,6 +102,18 @@ def check_spaces():
     check("no eighth space fits in: every two directions lie in exactly one of the seven",
           all(sum(a in s and b in s for s in SEVEN_SPACES) == 1
               for a, b in combinations(range(1, 8), 2)))
+    triples = list(combinations(SEVEN_SPACES, 3))
+    lines_of = lambda triple: [set(s) & set(t) for s, t in combinations(triple, 2)]
+    with_one_line = [t for t in triples if set.intersection(*map(set, t))]
+    without = [t for t in triples if t not in with_one_line]
+    check(f"of the {len(triples)} ways to choose three of the seven, {len(with_one_line)} have a line in "
+          f"common; in the other {len(without)} every two share a different line",
+          (len(triples), len(with_one_line), len(without)) == (35, 7, 28)
+          and all(len(set.union(*lines_of(t))) == 3 for t in without))
+    left = [len(automorphisms_fixing(fixed)) for fixed in (REALS, LINE, MY_SPACE, MY_SPACE + (4,))]
+    check("the turns that keep the rule of multiplication have 14 dimensions; 8 are left if the line is "
+          "held fixed, 3 if my space is, none if a direction of your space is as well",
+          left == [14, 8, 3, 0])
     check("the product of two directions outside a space lies in the space",
           all(not any(doubled_product(unit(a), unit(b))[4:])
               for a, b in product(range(4, 8), repeat=2)))
@@ -521,6 +533,17 @@ def check_what_comes_back():
     mine, yours, neither = unit(2), unit(4), unit(6)
     check("one factor from each of mine, yours and neither leads back to the line",
           not any(doubled_product(mine, doubled_product(yours, neither))[2:]))
+
+    pair = electric_charge()
+    charges_from = {start: [charge_of(relations_from_part_to_part(start, arrival, 1)[0], pair)
+                            for arrival in PARTS] for start in PARTS}
+    colours = ("mine", "yours", "neither")
+    lepton = charges_from["both"]
+    quark_and_antiquark = [p - q for c in colours for p, q in product(charges_from[c], repeat=2)]
+    three_quarks = [sum(three) for three in product(*(charges_from[c] for c in colours))]
+    check("whatever comes back to the line has a whole charge: leptons, a quark with an antiquark, "
+          "three quarks", all(q.denominator == 1 for q in lepton + quark_and_antiquark + three_quarks)
+          and all(q.denominator == 3 for c in colours for q in charges_from[c]))
 
 
 # ---------------------------------------------------------------------------

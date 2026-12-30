@@ -1,6 +1,6 @@
 # A Space of One's Own
 
-*Working note on two gaps left open in [[from-votes-to-relations]] and [[hidden-from-below]]: why relations should hold eight values and not four, and why one end of a relation is seen from the quaternions and the other from the complex numbers. Both have the same answer if space belongs to the one who looks. The mathematics is exact, and most of it is known. What it says about perspectives and about particles is a reading. The later sections say what is taken from elsewhere, what is open and what was checked.*
+*Working note on two gaps left open in [[from-votes-to-relations]] and [[hidden-from-below]]: why relations should hold eight values and not four, and why one end of a relation is seen from the quaternions and the other from the complex numbers. Both have the same answer if space belongs to the one who looks. The mathematics is exact, and most of it is known. What it says about perspectives and about particles is a guess. The later sections say what is taken from elsewhere, what is open and what was checked.*
 
 ## The point
 
@@ -69,6 +69,14 @@ At most seven spaces can all stand to each other in this way, with one line for 
 
 *Reading.* The numbers three, two and one in the group of the Standard Model count what is open around a line that two perspectives share: all spaces, all but my own, and the line itself.
 
+## What all spaces have in common
+
+All of this uses one rule, the way in which relations multiply. It is the same for all spaces. The turns that keep it form the group G₂, and for them all directions are alike. So the common rule knows of no time. A time comes in only when two spaces are compared, and then it is the line that these two share.
+
+Every two of the seven spaces share a line. Three of them need not. Of the 35 ways to choose three, 7 have one line common to all. In the other 28 every two share a line, but each pair a different one. *Reading.* Time belongs to a pair. It is no part of what all have in common, and there need not be one that holds for all.
+
+The two larger forces come out of the same rule step by step. G₂ has 14 dimensions. If the line is held fixed, 8 are left, and this is the strong force. If my space is held fixed as well, 3 are left, and this is the weak force. If a direction of your space is held fixed too, nothing is left.
+
 ## What comes along the line
 
 Now take what comes from you to me along the line with the speed of light. For these relations iψ = ψi, and such a ψ is a table of 4 × 4 complex numbers. It says how much of each part at your end arrives in each part at mine. So there are sixteen kinds, and they are the particles of one generation, with a right-handed neutrino, which has not been observed. The numbers are electric charges.
@@ -136,6 +144,16 @@ So we agree on the speed along the line. What is left over is equally large for 
 
 **Turning about the line** is a rotation of space for me. For what comes along the line it measures the spin. You do not notice it, because it leaves the line alone. For you it is an inner symmetry, half the hypercharge together with the turn of colour that singles out my space. The [[outline]] says that the same symmetries appear twice, outside and inside. In this case it is one symmetry seen from two ends.
 
+## The line and light
+
+The line is all that I know of your end. So whatever we can measure of each other has to show on the line. Three things fit this.
+
+- *Motion.* The one boost that both of us see is the one along the line. What it does to light on the line is to shift its frequency, and this can be read off at either end.
+- *Force.* What is coloured shows only in combinations that colour leaves alone, and the weak force would move the mark. What is left is the turn of the line that neither space notices, and this is electromagnetism. Without a common line there is none ([[hidden-from-below]]).
+- *Charge.* Whatever comes back to the line has a whole charge. A lepton starts on the line. A quark starts off it and has a charge in thirds, because the three spaces together give back what the line turns. So a proton has exactly the charge of a positron. Both are counted in turns of the same line.
+
+*Reading.* The line is what can be measured of each other, and light is what measures it. This is the author's suggestion. One thing has to be added. The relation that is on the line at both ends is the right-handed neutrino, and light does not see it, because it turns along at both ends. So light does not show the line itself. It shows what differs from it.
+
 ## If the two ends count alike
 
 A weak turn at my end leaves my space alone, and with it the line. So you count it to the colour of my end. If a turn has one strength, whoever names it, and if you are as good a perspective as I am, then the weak force is as strong as the strong force. If both ends also count alike for the phase of the line, the squared sine of the weak mixing angle is 3/8.
@@ -145,8 +163,8 @@ These are the relations of unified theories, here without a larger group, from e
 ## What this does not settle
 
 - **Two names for one relation.** If you look at the same relation from your end, rows and columns of the table change places. What I call a right-handed electron starts on the line and arrives in my space off the line. For you it lies off the line at the other end, so it is a quark. The right-handed neutrino is the only relation that is a lepton for both of us. So the two ends cannot be two people in a laboratory, who agree on what an electron is. People who look at the same things stand at the same end.
-- **Who stands at the other end.** It could be one other perspective, or everything that is not this one. With several others, the weak turns and the phase would be the same for all my relations, but every other end would have a colour of its own. In the Standard Model all quarks share one colour. This speaks for a single other end, and so does the picture of the [[outline]], in which a perspective is a boundary with everything else on its other side. How several others fit together is not worked out.
-- **Why your space is marked at my end,** and what sets the length of the mark. The sizes of the masses, the three generations and any dynamics are open as before. The equation of free motion is assumed.
+- **Who stands at the other end.** It could be one other perspective, or everything that is not this one. With several others who do not know each other, the weak turns and the phase would be the same for all my relations, but every other end would have a colour of its own. In the Standard Model all quarks share one colour. So either there is a single other end, as in the picture of the [[outline]], in which a perspective is a boundary with everything else on its other side, or the others know each other. In the second case they share one colour, and each of them gives a copy of the generation ([[direct-or-through-another]]).
+- **Why your space is marked at my end,** and what sets the length of the mark. The sizes of the masses and any dynamics are open as before. For the three generations there is a guess ([[direct-or-through-another]]). The equation of free motion is assumed.
 - **Spaces that nearly share a line.** All of this is stated for a line that is shared exactly. [[hidden-from-below]] follows the other case by degree for hypercharge, and not further.
 
 ## Relation to other work
@@ -165,7 +183,7 @@ In what was read there was no derivation of ℍ at one end and ℂ at the other 
 
 ## What is checked
 
-The script `scripts/a_space_of_ones_own.py` recomputes the statements above with whole numbers and fractions: what two spaces have in common, for the seven spaces along the units and for 300 pairs in general position; the three cases of the table; what each end sees and what both see; the condition on the two motions; the four parts; the charges of the sixteen kinds in both directions; the mark, what it leaves hidden and the four masses it allows; the combinations that come back; and the mixing angle. The two energies are computed to lowest order from the measured strengths (Navas and others 2024). The script needs only Python and `scripts/hidden_from_below.py` in the same folder, and it runs in about three seconds. Twenty-five errors were put into copies of it on purpose, one at a time, and the checks noticed each of them. That there are no more than four masses, each with a phase that makes no difference here, was only counted numerically.
+The script `scripts/a_space_of_ones_own.py` recomputes the statements above with whole numbers and fractions: what two spaces have in common, for the seven spaces along the units and for 300 pairs in general position; which three of the seven share a line; what is left of G₂ if the line and the spaces are held fixed; the three cases of the table; what each end sees and what both see; the condition on the two motions; the four parts; the charges of the sixteen kinds in both directions; the mark, what it leaves hidden and the four masses it allows; the combinations that come back, and their whole charges; and the mixing angle. The two energies are computed to lowest order from the measured strengths (Navas and others 2024). The script needs only Python and `scripts/hidden_from_below.py` in the same folder, and it runs in about three seconds. Twenty-eight errors were put into copies of it on purpose, one at a time, and the checks noticed each of them. That there are no more than four masses, each with a phase that makes no difference here, was only counted numerically.
 
 The file `lean/ASpaceOfOnesOwn.lean` holds proofs of the following, checked in Lean without a library: two directions outside a space multiply into it (`outside_times_outside`); what two spaces have in common is at least 3/4, with equality only for 60 degrees (`no_space_is_foreign`, `least_in_common`); the seven spaces, one line for every two of them and three of them around every line (`seven_spaces`, `one_line_in_common`, `three_around_each`); the four parts (`four_parts`); the condition on the two motions (`agree_along_the_line`, `both_orders`); and that the mark brings back what lies outside (`the_mark_brings_back`).
 

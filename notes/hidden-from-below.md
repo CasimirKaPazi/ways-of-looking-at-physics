@@ -165,7 +165,7 @@ The 64 dimensions hold one generation. Three ways to find the others were follow
 
 - Triality turns the 64 relations into two further sets of 64. Two of the three sets together hold one generation and its mirror image, in which the handedness is reversed. The third has other charges and whole-numbered spin.
 - The sedenions, the next doubling after the octonions, contain three copies of 𝕆 at angles of 60 degrees to each other, and every automorphism of 𝕆 maps each of them to itself. The three copies share only ℝ, so each has its own i.
-- Three copies of ℍ can be chosen that contain the same ℂ and are otherwise perpendicular. They divide the same 64 dimensions in three ways and bring no new ones.
+- Three copies of ℍ can be chosen that contain the same ℂ and are otherwise perpendicular. They divide the same 64 dimensions in three ways and bring no new ones. It is different if each of the three belongs to a perspective with octonions of its own ([[direct-or-through-another]]).
 
 In the first two cases the obstacle has the same form. The weak force and colour carry over without difficulty, because they consist of automorphisms of 𝕆, and these act alike on every copy. Spin and hypercharge do not carry over. They move the number 1, and a rotation that moves the number 1 does not act alike on the copies.
 
@@ -204,7 +204,7 @@ In the papers that were read there was no statement for two arbitrary algebras, 
 - Why ℍ at one end and ℂ at the other. ℍ is the most that can be glued from every place ([[how-much-can-be-glued]]). At the second end every imaginary unit adds a dimension of time, and the [[outline]] asks for one, because a record is ordered along one line. This says what each choice does. It does not say why the two ends differ in this way. [[a-space-of-ones-own]] proposes a reason: ℍ is the space of the one who looks, and ℂ is what two different spaces have in common.
 - Why there is a marked direction at all, and what sets its length. In [[a-space-of-ones-own]] the direction is read as the place of the other's space.
 - Masses, the strengths of the forces, and any dynamics. If the forces are taken to be equally strong, for which exchanging the two ends would be a reason ([[a-space-of-ones-own]]), the squared sine of the weak mixing angle is 3/8 when all relations are counted, the value known from unified theories, and 1/4 when only the leptons are counted. The measured value is about 0.23.
-- The three generations.
+- The three generations. [[direct-or-through-another]] makes a guess.
 - An algebra as a place to look from is a model of a perspective. It knows one way of not noticing, which is to commute with multiplication from the left. How much of what the [[outline]] means by a perspective survives in this model is not clear.
 
 ## What is checked
