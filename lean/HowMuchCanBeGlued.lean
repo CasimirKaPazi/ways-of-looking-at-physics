@@ -18,6 +18,9 @@ relations together then keeps lengths, and this is how it is stated here (`Lossl
 * `fourth_triangle`: let one of four perspectives be related to the others by three independent
   units, and let every triangle that it takes part in close. Then the triangle of the other three
   contradicts itself.
+* `no_reference_of_ones_own`: the perspective between two relations can turn its reference alone
+  only by what the grouping leaves free, so not at all in the direction of a unit that has two
+  further independent units.
 * `six_triangles`: six triangles in which the order matters cannot be held by three separate
   observers.
 
@@ -275,6 +278,18 @@ theorem regroup {a b c : V} (h : t.Independent a b c) :
   rw [s1, s2, s3, t.close_neg]
   grind
 
+/-- **No reference of one's own.** Let x and y be relations that meet in one perspective. If it
+turns its reference by u, x becomes xu, and y becomes u backwards and then y. The other two
+perspectives do not notice this if (xu)y' = x(uy') for all x and y'. Then u has no part in the
+direction of a, if a lies between two units b and c and the three are independent. -/
+theorem no_reference_of_ones_own {a b c u : V} (h : t.Independent b a c)
+    (unnoticed : t.close (t.close b u) c = t.close b (t.close u c)) : ip u a = 0 := by
+  have left := t.first_side (t.close b u) (t.close b a) c
+  have right := t.second_side b (t.close u c) (t.close a c)
+  rw [t.second_side, unnoticed, regroup h, ip_comm, ip_neg, ip_comm, right, t.first_side,
+    h.ua.2, h.uc.2] at left
+  grind
+
 /-! ## If the grouping does not matter -/
 
 /-- **At most four values.** If longer chains of relations can be grouped in any way, there are no
@@ -438,6 +453,7 @@ open HowMuchCanBeGlued
 #print axioms Lossless.square
 #print axioms Lossless.apart_without_contradiction
 #print axioms no_three_if_order_free
+#print axioms Referred.no_reference_of_ones_own
 #print axioms Referred.no_three_units_if_grouping_free
 #print axioms Referred.no_four_units
 #print axioms Referred.fourth_triangle_closes

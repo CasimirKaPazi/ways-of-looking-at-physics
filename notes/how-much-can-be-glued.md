@@ -103,6 +103,18 @@ In the voting project, four claims on the faces of a tetrahedron of which any th
 
 **Five perspectives.** The fourth limit is now a matter of counting. Four independent units would give five perspectives, any four of which are related in the way just described. There are five sets of four, and in each the number of contradicting triangles would be odd. But every triangle lies in two of the five sets, so the five numbers add up to an even number. Five odd numbers do not.
 
+## What each perspective can choose
+
+Which relation is called 1 is a choice, and each perspective can make it for itself as long as the others do not notice. Let B stand between A and C, related to them by x and y. If B turns its reference by a relation u of length one, x becomes xu, and y becomes ūy, where ū is u backwards. A and C notice nothing if this still gives the same, (xu)(ūy) = xy for all x and y.
+
+If the grouping does not matter, this holds for every u. So with one, two or four values every perspective has a reference of its own and can turn it without the others. With one value it is what counts as yes, with two it is where an angle begins, and with four it is a frame of three directions.
+
+With eight values it holds only for u = 1 and u = −1. *Proof.* Put y = uy′. The condition is then (xu)y′ = x(uy′) for all x and y′. For every unit a there are units b and c such that b, a and c are independent. Take x = b and y′ = c, and compare both sides with (ba)c. The left side gives the part of u in the direction of a, because angles are kept. The right side gives the opposite of it, because (ba)c = −b(ac). So this part is zero, for every unit a. ∎
+
+A relation with eight values therefore has no ends that could be turned one by one. What has two ends again is a chain of several such relations. This is where [[hidden-from-below]] begins.
+
+In physics the freedom to turn one's own reference is called a gauge symmetry. With two values it is that of electromagnetism, with four values that of the weak force, and in loop quantum gravity also that of directions in space ([[from-votes-to-relations]]). With eight values there is no such symmetry in the usual sense. A proposal that changes what is meant by it is due to Ootsuka, Tanaka and Loginov (2005).
+
 ## What separate observers can hold
 
 One can also ask who could find such relations. Let three observers share a system. Each is asked about one relation on a side of its own and answers with + or −, and the product of the three answers should on average be t(x, y, z). That the observers are separate means that it makes no difference in which order they are asked.
@@ -127,6 +139,8 @@ The six triangles are the rows and columns of a square of nine questions. It is 
 *Reading.* What separate observers can hold ends with the complex numbers, because there is no order between them. What goes beyond that does not lie in what is found side by side. It lies in how one relation follows on another.
 
 ## The same tables in voting
+
+A table in which nothing contradicts describes voters. Take k yes/no questions and 2ᵏ voters, one for each way to answer all of them. The questions, their products, and the question to which all say yes are 2ᵏ directions at right angles, and they combine without any sign. (The product of two questions asks whether both get the same answer.) Mixtures lose something then: what only those hold who say yes and what only those hold who say no give nothing together. By the first limit this cannot be avoided with more than one voter. In the tables of ℂ, ℍ and 𝕆 signs have taken the place of the voters.
 
 For single values a table of signs says which triangles close. Among the units it can be read as a majority relation: a beats b if ab is one of the named units, and b beats a if ab is the opposite of one. Because ab = −ba, always exactly one of the two holds.
 
@@ -160,7 +174,7 @@ The proofs of the four limits by counting changes of sign, the statements on fou
 
 ## What is open
 
-- The step from votes to this definition. The outline begins with votes. Here the majority cycle appears as a table, and not yet as the failure to bring votes together.
+- The step from votes to this definition. [[from-votes-to-relations]] leads from the rankings of three alternatives to relations with four values. How relations with eight values could come from votes is open.
 - What happens if something may be lost. Most gluing loses something. How little has to be lost with more than eight values is not treated here.
 - Relations that hold different numbers of values, as between perspectives that resolve differently. The third relation then needs a certain minimum. A bound for it is due to Hopf and Stiefel, and the question as a whole is open (see Zhang and Zhu 2026).
 - More than three distinctions without loss. Triangles are not enough for this. The contradiction would have to sit on something that relates triangles to each other. Whether this leads into the tower of relations of the [[outline]] is open.
@@ -168,9 +182,9 @@ The proofs of the four limits by counting changes of sign, the statements on fou
 
 ## What is checked
 
-The file `lean/HowMuchCanBeGlued.lean` contains the law of the square (`square`); that without contradiction all combinations can be told apart (`apart_without_contradiction`); parts 2, 3 and 4 for units (`no_three_if_order_free`, `no_three_units_if_grouping_free`, `no_four_units`); the complete contradiction of the fourth triangle (`fourth_triangle`) and that it closes if the grouping is free (`fourth_triangle_closes`); and the six triangles (`six_triangles`). It holds for relations and mixtures in general and not only for tables. The step from units to the number of values is made above by hand.
+The file `lean/HowMuchCanBeGlued.lean` contains the law of the square (`square`); that without contradiction all combinations can be told apart (`apart_without_contradiction`); parts 2, 3 and 4 for units (`no_three_if_order_free`, `no_three_units_if_grouping_free`, `no_four_units`); the complete contradiction of the fourth triangle (`fourth_triangle`) and that it closes if the grouping is free (`fourth_triangle_closes`); that a perspective cannot turn its reference alone in the direction of a unit that has two further independent units (`no_reference_of_ones_own`); and the six triangles (`six_triangles`). It holds for relations and mixtures in general and not only for tables. The step from units to the number of values is made above by hand.
 
-The script `scripts/how_much_can_be_glued.py` recomputes the examples and the counts with whole numbers. It covers that the four products keep lengths and that doubling once more does not; that the tables with 2, 4 and 8 values are unique up to names, and that there is none with 16; what can be arranged by a choice of names, and how many entries can be free of contradiction; the degree to which the fourth triangle closes; the four and the five perspectives; the state of Greenberger, Horne and Zeilinger; and the statements on voting. Fifteen errors were put into copies of the script on purpose, one at a time, and the checks noticed each of them. Three other changes were not noticed, because they do not alter any result.
+The script `scripts/how_much_can_be_glued.py` recomputes the examples and the counts with whole numbers. It covers that the four products keep lengths and that doubling once more does not; that the tables with 2, 4 and 8 values are unique up to names, and that there is none with 16; what can be arranged by a choice of names, and how many entries can be free of contradiction; the degree to which the fourth triangle closes; the four and the five perspectives; the references that can be turned alone; the state of Greenberger, Horne and Zeilinger; and the statements on voting. Seventeen errors were put into copies of the script on purpose, one at a time, and the checks noticed each of them, one only after a condition had been added. Three other changes were not noticed, because they do not alter any result.
 
 ## References
 
@@ -188,6 +202,7 @@ The script `scripts/how_much_can_be_glued.py` recomputes the examples and the co
 - Mermin, N. D. (1990). Simple unified form for the major no-hidden-variables theorems. *Physical Review Letters* 65, 3373-3376. [doi:10.1103/PhysRevLett.65.3373](https://doi.org/10.1103/PhysRevLett.65.3373). Not read.
 - Morier-Genoud, S. and Ovsienko, V. (2011). A series of algebras generalizing the octonions and Hurwitz-Radon identity. *Communications in Mathematical Physics* 306, 83-118. [doi:10.1007/s00220-011-1279-9](https://doi.org/10.1007/s00220-011-1279-9). Not read in full, only Sections 3 and 6.
 - Peres, A. (1990). Incompatible results of quantum measurements. *Physics Letters A* 151, 107-108. [doi:10.1016/0375-9601(90)90172-K](https://doi.org/10.1016/0375-9601%2890%2990172-K). Not read.
+- Ootsuka, T., Tanaka, E. and Loginov, E. (2005). Non-associative gauge theory. [arXiv:hep-th/0512349](https://arxiv.org/abs/hep-th/0512349). Only the abstract and introduction were read.
 - Wilson, K. G. (1974). Confinement of quarks. *Physical Review D* 10, 2445-2459. [doi:10.1103/PhysRevD.10.2445](https://doi.org/10.1103/PhysRevD.10.2445). Not read.
 - Yuzvinsky, S. (1981). Orthogonal pairings of Euclidean spaces. *Michigan Mathematical Journal* 28, 131-145. [doi:10.1307/mmj/1029002504](https://doi.org/10.1307/mmj/1029002504). Not read.
 - Zhang, C. and Zhu, H. (2026). Intercalate matrices and the Hopf-Stiefel function. [arXiv:2612.43074](https://arxiv.org/abs/2612.43074). Only the introduction was read.

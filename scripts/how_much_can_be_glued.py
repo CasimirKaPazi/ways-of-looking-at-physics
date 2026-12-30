@@ -289,6 +289,17 @@ def difference_of_groupings(x, y, z):
     return plus(closing(closing(x, y), z), closing(x, closing(y, z)), -1)
 
 
+def check_references():
+    print("\nReferences that one perspective can turn without the others")
+    for size, expected in ((1, 1), (2, 2), (4, 4), (8, 1)):
+        # all u with (x u) y = x (u y): one row for each value that u can have
+        noticed = [[entry for x in range(size) for y in range(size)
+                    for entry in difference_of_groupings(value(x, size), value(u, size), value(y, size))]
+                   for u in range(size)]
+        free = size - rank(noticed)
+        check(f"{size} values: they fill {free} of {size} dimensions", free == expected)
+
+
 def check_perspectives():
     print("\nFour and five perspectives")
     numbers = random.Random(2026)
@@ -480,6 +491,36 @@ def table_from_cycles(cycles, size):
     return table
 
 
+def check_voters():
+    print("\nA table without contradictions is an electorate")
+    numbers = random.Random(1951)
+    for size in (2, 4, 8):
+        def close_without_signs(x, y):
+            result = [0] * size
+            for a, b in product(range(size), repeat=2):
+                result[a ^ b] += x[a] * y[b]
+            return result
+
+        def seen_by_voter(x, voter):
+            """A voter answers every single value with 1 or -1, and mixtures accordingly."""
+            return sum(entry * (-1) ** bin(a & voter).count("1") for a, entry in enumerate(x))
+
+        answers = {tuple(seen_by_voter(value(a, size), voter) for a in range(size))
+                   for voter in range(size)}
+        voter_by_voter = len(answers) == size                 # all voters differ
+        for _ in range(50):
+            x, y = ([numbers.randint(-9, 9) for _ in range(size)] for _ in range(2))
+            together = close_without_signs(x, y)
+            voter_by_voter &= all(seen_by_voter(together, voter)
+                                  == seen_by_voter(x, voter) * seen_by_voter(y, voter)
+                                  for voter in range(size))
+        those_who_say_yes = plus(value(0, size), value(1, size))
+        those_who_say_no = plus(value(0, size), value(1, size), -1)
+        check(f"{size} values without signs: closing goes voter by voter for {size} voters, and what "
+              "belongs to yes and what belongs to no give nothing together",
+              voter_by_voter and not any(close_without_signs(those_who_say_yes, those_who_say_no)))
+
+
 def check_voting():
     print("\nThe same tables in voting: a beats b if a and b, in this order, close")
     check("4 values: nothing is lost if the three units form a majority cycle, in either direction",
@@ -534,7 +575,9 @@ if __name__ == "__main__":
     check_tables()
     check_units()
     check_perspectives()
+    check_references()
     check_observers()
     check_counts()
+    check_voters()
     check_voting()
     print("\nAll checks passed." if all_checks_passed else "\nSome checks FAILED.")
