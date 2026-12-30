@@ -1,3 +1,4 @@
 *.patch
 *.obsidian
 *local/
+__pycache__/
