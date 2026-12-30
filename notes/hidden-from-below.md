@@ -157,7 +157,7 @@ So everything moves at the speed of light, and mass is the part of the motion th
 
 *Reading.* Whatever has a place and a time of its own has to go back and forth between the two patches. Without a marked direction there would be only light.
 
-φ acts on all relations alike. In this form it gives the same mass to every particle of the generation, which is not what is observed.
+In this form φ acts on all relations alike and gives the same mass to every particle of the generation, which is not what is observed. The group leaves room for four different masses ([[a-space-of-ones-own]]).
 
 ## Three generations
 
@@ -201,9 +201,9 @@ In the papers that were read there was no statement for two arbitrary algebras, 
 
 ## What is open
 
-- Why ℍ at one end and ℂ at the other. ℍ is the most that can be glued from every place ([[how-much-can-be-glued]]). At the second end every imaginary unit adds a dimension of time, and the [[outline]] asks for one, because a record is ordered along one line. This says what each choice does. It does not say why the two ends differ in this way.
-- Why there is a marked direction at all, and what sets its length.
-- Masses, the strengths of the forces, and any dynamics. If the forces are taken to be equally strong, the squared sine of the weak mixing angle is 3/8 when all relations are counted, the value known from unified theories, and 1/4 when only the leptons are counted. The measured value is about 0.23.
+- Why ℍ at one end and ℂ at the other. ℍ is the most that can be glued from every place ([[how-much-can-be-glued]]). At the second end every imaginary unit adds a dimension of time, and the [[outline]] asks for one, because a record is ordered along one line. This says what each choice does. It does not say why the two ends differ in this way. [[a-space-of-ones-own]] proposes a reason: ℍ is the space of the one who looks, and ℂ is what two different spaces have in common.
+- Why there is a marked direction at all, and what sets its length. In [[a-space-of-ones-own]] the direction is read as the place of the other's space.
+- Masses, the strengths of the forces, and any dynamics. If the forces are taken to be equally strong, for which exchanging the two ends would be a reason ([[a-space-of-ones-own]]), the squared sine of the weak mixing angle is 3/8 when all relations are counted, the value known from unified theories, and 1/4 when only the leptons are counted. The measured value is about 0.23.
 - The three generations.
 - An algebra as a place to look from is a model of a perspective. It knows one way of not noticing, which is to commute with multiplication from the left. How much of what the [[outline]] means by a perspective survives in this model is not clear.
 

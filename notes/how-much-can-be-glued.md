@@ -160,7 +160,7 @@ That the values cannot be named without contradiction is not put in here. It fol
 
 What can be glued from every place at once has at most four dimensions. The others are there for each perspective, but not in a way on which all can agree. This may be what the [[outline]] means by dimensions that are folded away.
 
-It may also bear on [[hidden-from-below]], where ℍ and ℂ are the two places to look from and no reason is given for them. ℍ is the most that can be glued from every place, and ℂ is the most that separate observers can hold. Whether this is the reason is not clear.
+It also bears on [[hidden-from-below]], where ℍ and ℂ are the two places to look from. ℍ is the most that can be glued from every place. A perspective then has only a part of the eight dimensions as its space, and different perspectives can have different ones. ℂ is what two different spaces have in common, if they have anything in common ([[a-space-of-ones-own]]). It is also the most that separate observers can hold. Whether the two are connected is not clear.
 
 ## Relation to other work
 
@@ -174,7 +174,7 @@ The proofs of the four limits by counting changes of sign, the statements on fou
 
 ## What is open
 
-- The step from votes to this definition. [[from-votes-to-relations]] leads from the rankings of three alternatives to relations with four values. How relations with eight values could come from votes is open.
+- The step from votes to this definition. [[from-votes-to-relations]] leads from the rankings of three alternatives to relations with four values. Eight are needed if each perspective is to have a space of its own ([[a-space-of-ones-own]]). How they could come from votes is open.
 - What happens if something may be lost. Most gluing loses something. How little has to be lost with more than eight values is not treated here.
 - Relations that hold different numbers of values, as between perspectives that resolve differently. The third relation then needs a certain minimum. A bound for it is due to Hopf and Stiefel, and the question as a whole is open (see Zhang and Zhu 2026).
 - More than three distinctions without loss. Triangles are not enough for this. The contradiction would have to sit on something that relates triangles to each other. Whether this leads into the tower of relations of the [[outline]] is open.
