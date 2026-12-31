@@ -3,7 +3,8 @@ Direct, or through another: checks
 ==================================
 
 Companion to the note "Direct, or Through Another". Parts 1 to 3 are computed with whole numbers
-and fractions, so zero means exactly zero. Part 4 compares with measured values and is rounded.
+and fractions, so zero means exactly zero. Parts 4 to 6 use complex numbers and measured values and
+are rounded.
 
 The tables of the octonions and the exact linear algebra are taken from hidden_from_below.py,
 which has to lie in the same folder. Nothing has to be installed. Run it with
@@ -21,19 +22,21 @@ How things are written down
   together with a turn b[n] at the other end changes it by  a psi[n] - psi[n] b[n].
 * A map between two others is an 8 x 8 table that keeps the rule of multiplication and leaves the
   line in place.
+* A kind of relation is written either by its parts (direct, one way, the other way), or by the
+  numbers at the four corners (me, the first, the second, the third).
 """
 
 from cmath import exp, phase, pi
 from fractions import Fraction
-from itertools import product
-from math import degrees, sqrt
+from itertools import combinations, product
+from math import acos, degrees, sqrt
 import random
 
 import hidden_from_below as octonions
 from hidden_from_below import (
-    COMPLEX, LEFT, QUATERNIONS, automorphisms_fixing, check, combination, commutator,
-    doubled_product, flat, hidden_rotations, identity, is_zero, plus, projection_onto, rank, scaled,
-    solutions, times, transposed, unit, units_outside, zero,
+    COMPLEX, LEFT, QUATERNIONS, automorphisms_fixing, check, commutator, doubled_product, flat,
+    hidden_rotations, identity, is_zero, plus, projection_onto, rank, scaled, times, transposed,
+    unit, units_outside, zero,
 )
 
 LINE = COMPLEX                      # 1, i
@@ -278,6 +281,9 @@ U_C_T = (7.04e-6, 3.56e-3, 0.967)
 # their errors (Beccaria and others 2026, normal ordering).
 QUARK_SINES = {"12": 0.2251, "23": 0.04193, "13": 0.0037}
 NEUTRINO_SQUARES = {"12": (0.3033, 0.0057), "13": (0.02212, 0.00055), "23": (0.546, 0.024)}
+THREE_ERRORS_23 = (0.440, 0.587)        # what is allowed at three times the error
+# How far the share of nu 1 in the electron is above 2/3, as a fraction of it, in another fit (Barger 2026).
+OTHER_FIT = (0.0135, 0.0098)
 
 
 def direct_and_around(masses):
@@ -320,34 +326,48 @@ def check_masses():
           and degrees(phase(beta)) % 120 > 1)
 
 
+# Kinds of relation, each given by its parts (direct, one way, the other way).
+FOLLOWS_THE_RING = {"electron": (1, 1, 1),
+                    "muon": (1, THIRD_OF_A_TURN, THIRD_OF_A_TURN ** 2),
+                    "tau": (1, THIRD_OF_A_TURN ** 2, THIRD_OF_A_TURN)}
+WITHOUT_A_SENSE = {"nu 1": (0, 1, 1), "nu 2": (1, 0, 0), "nu 3": (0, 1, -1)}
+
+
+def share(first, second):
+    """How much of the first kind is found in the second."""
+    length = lambda x: sum(abs(entry) ** 2 for entry in x)
+    overlap = sum(complex(a).conjugate() * b for a, b in zip(first, second))
+    return abs(overlap) ** 2 / (length(first) * length(second))
+
+
+def close(first, second, error=1e-12):
+    return all(abs(a - b) < error for a, b in zip(first, second))
+
+
+def measured_shares_in_the_electron():
+    (s12, _), (s13, _) = NEUTRINO_SQUARES["12"], NEUTRINO_SQUARES["13"]
+    return {"nu 1": (1 - s12) * (1 - s13), "nu 2": s12 * (1 - s13), "nu 3": s13}
+
+
 def check_mixing():
-    # Kinds of relation, each given by its parts (direct, one way, the other way).
-    w = THIRD_OF_A_TURN
-    follows_the_ring = {"electron": (1, 1, 1), "muon": (1, w, w ** 2), "tau": (1, w ** 2, w)}
-    without_a_sense = {"nu 1": (0, 1, 1), "nu 2": (1, 0, 0), "nu 3": (0, 1, -1)}
-
-    def share(first, second):
-        length = lambda x: sum(abs(entry) ** 2 for entry in x)
-        overlap = sum(complex(a).conjugate() * b for a, b in zip(first, second))
-        return abs(overlap) ** 2 / (length(first) * length(second))
-
-    table = {(lepton, nu): share(follows_the_ring[lepton], without_a_sense[nu])
-             for lepton in follows_the_ring for nu in without_a_sense}
+    table = {(lepton, nu): share(FOLLOWS_THE_RING[lepton], WITHOUT_A_SENSE[nu])
+             for lepton in FOLLOWS_THE_RING for nu in WITHOUT_A_SENSE}
     expected = {"electron": (2 / 3, 1 / 3, 0), "muon": (1 / 6, 1 / 3, 1 / 2), "tau": (1 / 6, 1 / 3, 1 / 2)}
     check("shares of the three neutrinos: 2/3, 1/3, 0 in the electron and 1/6, 1/3, 1/2 in muon and tau",
           all(abs(table[lepton, nu] - expected[lepton][n]) < 1e-12
-              for lepton in expected for n, nu in enumerate(without_a_sense)))
+              for lepton in expected for n, nu in enumerate(WITHOUT_A_SENSE)))
     check("two particles that both follow the ring do not mix",
-          all(abs(share(follows_the_ring[a], follows_the_ring[b]) - (a == b)) < 1e-12
-              for a in follows_the_ring for b in follows_the_ring))
+          all(abs(share(FOLLOWS_THE_RING[a], FOLLOWS_THE_RING[b]) - (a == b)) < 1e-12
+              for a in FOLLOWS_THE_RING for b in FOLLOWS_THE_RING))
 
-    (s12, error12), (s13, _), (s23, error23) = (NEUTRINO_SQUARES[n] for n in ("12", "13", "23"))
-    measured = {"nu 1": (1 - s12) * (1 - s13), "nu 2": s12 * (1 - s13), "nu 3": s13}
+    (_, error12), (s13, error13), (s23, error23) = (NEUTRINO_SQUARES[n] for n in ("12", "13", "23"))
+    measured = measured_shares_in_the_electron()
     print("        measured in the electron: " + ", ".join(f"{nu} {x:.3f}" for nu, x in measured.items()))
     furthest = max(abs(measured[nu] - table["electron", nu]) for nu in measured)
     away = (1 / 3 - measured["nu 2"]) / (error12 * (1 - s13))
-    check(f"none of the three is off by more than 0.04, but nu 2 is off by {away:.1f} times the error",
-          0.03 < furthest < 0.04 and 6 < away < 7)
+    check(f"none of the three is off by more than 0.04, but nu 2 is off by {away:.1f} and nu 3 by "
+          f"{s13 / error13:.0f} times the error",
+          0.03 < furthest < 0.04 and 6 < away < 7 and s13 > 40 * error13)
     in_mu, in_tau = s23 * (1 - s13), (1 - s23) * (1 - s13)
     check(f"nu 3 has the shares {in_mu:.2f} in the muon and {in_tau:.2f} in the tau, equal shares would "
           f"be {abs(0.5 - s23) / error23:.1f} errors away", abs(0.5 - s23) < 2 * error23)
@@ -358,10 +378,172 @@ def check_mixing():
           + " percent", [round(x, 3) for x in staying] == [0.949, 0.948, 0.998])
 
 
+# ---------------------------------------------------------------------------
+# 5. From the fourth corner
+# ---------------------------------------------------------------------------
+# Each of the three ways divides four perspectives into two pairs, me with the one I turn to first, and
+# the two who remain. My pair gets the number 1, the other pair -1.
+
+WAYS_AT_THE_CORNERS = ((1, 1, -1, -1), (1, -1, 1, -1), (1, -1, -1, 1))
+
+
+def at_the_corners(parts):
+    return [sum(part * way[corner] for part, way in zip(parts, WAYS_AT_THE_CORNERS)) for corner in range(4)]
+
+
+def same_up_to_a_factor(first, second):
+    return abs(share(first, second) - 1) < 1e-12
+
+
+def equal_shares_of_nu_1(squared_sine_13, squared_sine_23):
+    """
+    The phase delta, in degrees, at which nu 1 has equal shares in muon and tau. Its share in the
+    electron is taken to be 2/3.
+    """
+    s13, s23 = sqrt(squared_sine_13), sqrt(squared_sine_23)
+    c13, c23 = sqrt(1 - squared_sine_13), sqrt(1 - squared_sine_23)
+    c12 = sqrt(2 / 3) / c13
+    s12 = sqrt(1 - c12 ** 2)
+    # In the muon |s12 c23 + c12 s23 s13 e^(i delta)|^2, in the tau |s12 s23 - c12 c23 s13 e^(i delta)|^2.
+    difference = (s12 ** 2 - (c12 * s13) ** 2) * (s23 ** 2 - c23 ** 2)
+    delta = acos(difference / (4 * s12 * c12 * s23 * c23 * s13))
+    in_muon = abs(s12 * c23 + c12 * s23 * s13 * exp(1j * delta)) ** 2
+    in_tau = abs(s12 * s23 - c12 * c23 * s13 * exp(1j * delta)) ** 2
+    assert abs(in_muon - 1 / 6) < 1e-12 and abs(in_tau - 1 / 6) < 1e-12
+    return degrees(delta)
+
+
+def check_fourth_corner():
+    print("\n5. From the fourth corner")
+    w = THIRD_OF_A_TURN
+    all_mixtures = [at_the_corners(parts) for parts in ((1, 0, 0), (0, 1, 0), (0, 0, 1))]
+    check("the three ways are the three independent differences among four perspectives",
+          all(sum(numbers) == 0 for numbers in all_mixtures) and rank(all_mixtures) == 3
+          and all(sum(a * b for a, b in zip(x, y)) == 0 for x, y in combinations(all_mixtures, 2)))
+    expected = {"electron": (3, -1, -1, -1), "muon": (0, 1, w, w ** 2), "tau": (0, 1, w ** 2, w),
+                "nu 1": (1, -1, 0, 0), "nu 2": (1, 1, -1, -1), "nu 3": (0, 0, 1, -1)}
+    kinds = {**FOLLOWS_THE_RING, **WITHOUT_A_SENSE}
+    check("at the corners the electron is me against the three others, muon and tau run around the "
+          "others, and the neutrinos live on pairs",
+          all(same_up_to_a_factor(at_the_corners(kinds[name]), expected[name]) for name in kinds))
+
+    exchanged = lambda x: [x[1], x[0], x[2], x[3]]                          # me and the first
+    changes = [[a - b for a, b in zip(x, exchanged(x))] for x in all_mixtures]
+    check("if the two ends are exchanged, me and the first, only one of all mixtures changes its sign: nu 1",
+          rank(changes) == 1 and all(same_up_to_a_factor(x, expected["nu 1"]) for x in changes if any(x)))
+    shares = [share(expected[lepton], expected["nu 1"]) for lepton in FOLLOWS_THE_RING]
+    check("it has the shares 2/3, 1/6, 1/6 in electron, muon and tau", close(shares, (2 / 3, 1 / 6, 1 / 6)))
+    counted = [share([n - 1] + [-1] * (n - 1), [1, -1] + [0] * (n - 2)) for n in (3, 4, 5)]
+    check("with n corners that are all alike it would be n / (2 (n - 1)): 3/4, 2/3, 5/8 for three, four, five",
+          close(counted, (3 / 4, 2 / 3, 5 / 8)))
+
+    (s12, error12), (s13, _), (s23, _) = (NEUTRINO_SQUARES[n] for n in ("12", "13", "23"))
+    measured, error = measured_shares_in_the_electron()["nu 1"], error12 * (1 - s13)
+    in_other_fit, error_in_other_fit = 2 / 3 * (1 + OTHER_FIT[0]), 2 / 3 * OTHER_FIT[1]
+    check(f"measured in the electron: {measured:.3f} +- {error:.3f}, which is {(measured - 2 / 3) / error:.1f} "
+          f"errors away, and in another fit {in_other_fit:.3f} +- {error_in_other_fit:.3f}, "
+          f"{OTHER_FIT[0] / OTHER_FIT[1]:.1f} errors away",
+          2 < (measured - 2 / 3) / error < 3 and 1 < OTHER_FIT[0] / OTHER_FIT[1] < 2)
+    expected_sine = 1 - 2 / (3 * (1 - s13))
+    check(f"the squared sine of theta 12 should be {expected_sine:.3f}, measured is {s12:.3f} +- {error12:.3f}",
+          round(expected_sine, 3) == 0.318)
+    best, low, high = (equal_shares_of_nu_1(s13, x) for x in (s23, *THREE_ERRORS_23))
+    check(f"delta should be {best:.0f} or {360 - best:.0f} degrees, and between {high:.0f} and {low:.0f} or "
+          f"between {360 - low:.0f} and {360 - high:.0f} for all allowed values of theta 23",
+          [round(x) for x in (best, high, low)] == [78, 67, 105])
+    left_over = degrees(acos(sqrt(1 - 3 * s13)))
+    check(f"nu 2 and nu 3 are turned against the rows of the table by {left_over:.1f} degrees",
+          round(left_over, 1) == 14.9)
+
+
+# ---------------------------------------------------------------------------
+# 6. The whole Fano plane
+# ---------------------------------------------------------------------------
+
+def signs_of_all_divisions(corner):
+    """
+    Four perspectives can be divided in seven ways, three times into two pairs and four times into one
+    and three others. Every corner gets a sign for each, 1 on the side of perspective 0 or, if one is set
+    apart, on the side of the three.
+    """
+    return [way[corner] for way in WAYS_AT_THE_CORNERS] + [-1 if corner == n else 1 for n in range(4)]
+
+
+def exchanges_that_keep_the_rule():
+    """
+    All exchanges of the units, with changes of sign, that keep the rule and leave the line in place, as
+    3 x 3 tables of complex numbers: they act on the three planes around the line, with i as the unit.
+    """
+    signed = [[sign * entry for entry in unit(n)] for n in OFF_THE_LINE for sign in (1, -1)]
+    planes = [unit(n) for n in (2, 4, 6)]
+    coordinate = lambda x, plane: complex(
+        sum(a * b for a, b in zip(x, plane)),
+        sum(a * b for a, b in zip(x, doubled_product(unit(1), plane))))
+    found = []
+    for j, l in product(signed, repeat=2):
+        table = map_with_images(j, l)
+        if rank(table) == 8 and keeps_the_rule(table):
+            images = [[sum(entry * x for entry, x in zip(row, plane)) for row in table] for plane in planes]
+            found.append([[coordinate(image, plane) for image in images] for plane in planes])
+    return found
+
+
+def patterns(group):
+    """
+    All tables of shares that arise if the charged leptons keep their form under one element of the group,
+    of order three with three different phases, and the neutrinos under two exchangeable elements that
+    give 1 if done twice.
+    """
+    one = [[complex(r == c) for c in range(3)] for r in range(3)]
+    product_of = lambda x, y: [[sum(x[r][n] * y[n][c] for n in range(3)) for c in range(3)] for r in range(3)]
+    same = lambda x, y: all(abs(a - b) < 1e-9 for a, b in zip(flat(x), flat(y)))
+    trace = lambda x: sum(x[n][n] for n in range(3))
+    mixture = lambda *terms: [[sum(factor * x[r][c] for factor, x in terms) for c in range(3)] for r in range(3)]
+
+    rings = [g for g in group if abs(trace(g)) < 1e-9 and same(product_of(g, product_of(g, g)), one)]
+    twice_one = [g for g in group if not same(g, one) and same(product_of(g, g), one)]
+    found = set()
+    for g, h in combinations(twice_one, 2):
+        gh = product_of(g, h)
+        if same(gh, product_of(h, g)):
+            # Each of g, h, gh leaves one kind of neutrino in place and reverses the two others.
+            neutrinos = [mixture((0.5, one), (0.5, x)) for x in (g, h, gh)]
+            for ring in rings:
+                again = product_of(ring, ring)
+                leptons = [mixture((1 / 3, one), (THIRD_OF_A_TURN ** k / 3, ring),
+                                   (THIRD_OF_A_TURN ** (2 * k) / 3, again)) for k in range(3)]
+                found.add(tuple(sorted(tuple(sorted((round(trace(product_of(a, b)).real, 6) for b in neutrinos),
+                                                    reverse=True)) for a in leptons)))
+    return found
+
+
+def check_whole_plane():
+    print("\n6. The whole Fano plane")
+    me, first, second, third = (signs_of_all_divisions(corner) for corner in range(4))
+    neutrinos = ([a - b for a, b in zip(me, first)], [a + b for a, b in zip(me, first)],
+                 [a - b for a, b in zip(second, third)])
+    check("if all seven ways to divide four count alike, the shares in the electron are 4/7, 3/7 and 0",
+          close([share(me, nu) for nu in neutrinos], (4 / 7, 3 / 7, 0)))
+    group = exchanges_that_keep_the_rule()
+    check("96 exchanges of the units, with changes of sign, keep the rule and leave the line in place",
+          len(group) == 96)
+    measured = sorted(measured_shares_in_the_electron().values(), reverse=True)
+    distance = lambda row: max(abs(a - b) for a, b in zip(row, measured))
+    rows = sorted({row for pattern in patterns(group) for row in pattern}, key=distance)
+    nearest, next_one = rows[:2]
+    print("        shares in the electron that this group can fix, nearest to the measured ones: "
+          + "; ".join(", ".join(f"{x:.3f}" for x in row) for row in rows[:3]))
+    check("nearest are 2/3, 1/3, 0 as before. Next come (2 + r)/6, 1/3, (2 - r)/6 with the square root r of 3",
+          close(nearest, (2 / 3, 1 / 3, 0), 1e-5)
+          and close(next_one, ((2 + sqrt(3)) / 6, 1 / 3, (2 - sqrt(3)) / 6), 1e-5))
+
+
 if __name__ == "__main__":
     check_several_others()
     check_one_time()
     check_three_ways()
     check_masses()
     check_mixing()
+    check_fourth_corner()
+    check_whole_plane()
     print("\nAll checks passed." if octonions.all_checks_passed else "\nSome checks FAILED.")

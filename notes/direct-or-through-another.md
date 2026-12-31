@@ -8,7 +8,7 @@ I can relate to you directly, or through another. If both come to the same, the 
 
 Let three others stand at the other end of the line, and let them know each other. Then I can relate to each of them directly, or around through the two others, in the one sense or in the other. The author's suggestion is that these three ways are the three generations.
 
-Two things speak for it. The three ways carry the same charges, so there are three copies of the sixteen particles, with one colour and one time for all. And the difference between quarks and leptons comes out roughly right. What has a charge notices in which sense the line is turned, and what is neutral does not. If this decides how the three ways are sorted, quarks of different generations hardly mix, and leptons mix strongly. With one further assumption the shares of the leptons come out close to the measured ones, but not exact.
+Two things speak for it. The three ways carry the same charges, so there are three copies of the sixteen particles, with one colour and one time for all. And the difference between quarks and leptons comes out roughly right. What has a charge notices in which sense the line is turned, and what is neutral does not. If this decides how the three ways are sorted, quarks of different generations hardly mix, and leptons mix strongly. I and the three others are four perspectives, and the three ways are the ways to divide the four into two pairs. Seen like this, neutrinos that are the same from both ends ask for one number: one of the three has a share of two thirds in the electron. Measured is 0.681 ± 0.006.
 
 It gives no masses.
 
@@ -44,7 +44,7 @@ Particles are what keeps its form in this. There are two natural ways to sort th
 
 **With the sense.** If the three others are alike, R changes a particle only by a turn of the line. Three equal turns have to make a whole one. So R turns the line not at all, or by a third in the one sense, or by a third in the other. For the first kind it makes no difference through whom I go, and every triangle closes. For the two others every triangle misses by a third of a turn.
 
-**Without the sense.** A neutrino has no charge. If it is its own antiparticle, which is not known, nothing in it can tell the one sense from the other. Then both ways around are alike for it, and one of its kinds is the difference between them. If, as a further assumption, the direct way does not mix with the ways around, the two other kinds are the direct way alone and both ways around together.
+**Without the sense.** A neutrino has no charge. If it is its own antiparticle, which this picture suggests ([[the-same-from-both-ends]]) but nobody knows, nothing in it can tell the one sense from the other. In the simplest case its three kinds are the direct way alone, both ways around together, and the difference between them.
 
 | | Direct | One way | The other way |
 |---|---|---|---|
@@ -59,6 +59,31 @@ Which kind gets which name is chosen to fit what is measured.
 
 *Reading.* The first generation, of which ordinary matter consists, is the one for which all triangles close.
 
+## From the fourth corner
+
+So far I looked at three others. But I am a perspective too, so there are four of us ([[four-perspectives]]). The author suggested looking at the three ways from there.
+
+Each way begins with a pair, me and the one I turn to first. The two who remain are a pair as well. So **the three ways are the three ways to divide four perspectives into two pairs**. None of the four is preferred in this. Whoever looks finds the same three ways.
+
+Give my pair the number 1 and the other pair −1. A mixture of the three ways then puts a number at each of the four corners, and these four add up to zero. So the three ways are the three independent differences among four perspectives. These are the kinds from the table above, each up to a factor.
+
+| | Me | The first | The second | The third |
+|---|---|---|---|---|
+| electron | 3 | −1 | −1 | −1 |
+| muon | 0 | 1 | a third of a turn | two thirds of a turn |
+| tau | 0 | 1 | two thirds of a turn | a third of a turn |
+| neutrino ν₁ | 1 | −1 | 0 | 0 |
+| neutrino ν₂ | 1 | 1 | −1 | −1 |
+| neutrino ν₃ | 0 | 0 | 1 | −1 |
+
+The electron is the difference between me and all others. In muon and tau I have no part. They run around the three others, in the one sense or in the other. So what is charged belongs to a corner, and what is neutral belongs to a pair.
+
+*Reading.* Ordinary matter is what differs between the one who looks and the rest.
+
+**What changes.** Among the three others alone, that both ways around are alike means that the second and the third can be exchanged. This singles out the difference between these two, ν₃, and leaves the electron no share in it. From the fourth corner the condition is another one. What is the same from both ends should stay what it is if the ends are exchanged, and the ends are me and the first. This reverses only one of all mixtures, the difference between me and the first, and leaves alone what is at right angles to it. So this difference is one of the three neutrinos, ν₁, whatever else holds, and its share in the electron is two thirds. The rows for ν₂ and ν₃ would need both exchanges, and nothing asks for the one of the second and the third.
+
+**The whole Fano plane.** Four perspectives can be divided in seven ways, and these are the seven points of the plane. The three ways are three of them. The four others set one apart from the rest. If all seven count alike, the numbers do change: two thirds and one third become 4/7 and 3/7. This leads away from what is measured. One can also take all exchanges of the seven units, with changes of sign, that keep the rule and leave the line in place. These are 96, where the exchanges of four perspectives are 24. They allow one more pattern near the measured one, with the shares 0.622, 0.333 and 0.045 in the electron. It is worse as well *(computed)*. What helps is to ask for less.
+
 ## Compared with what is measured
 
 **Quarks.** A weak turn leads from d to u. Both have a charge, so both are sorted with the sense, into the same three kinds. A weak turn then never leads from one generation to another. In fact it stays within the generation in 95 percent of the cases for the first two generations and in 99.8 percent for the third.
@@ -67,12 +92,20 @@ Which kind gets which name is chosen to fit what is measured.
 
 | | ν₁ | ν₂ | ν₃ |
 |---|---|---|---|
-| from the table above | 0.667 | 0.333 | 0 |
+| the simplest case, both tables above | 0.667 | 0.333 | 0 |
+| only the two ends can be exchanged | 0.667 | 0.333 for both together | |
 | measured | 0.681 ± 0.006 | 0.297 ± 0.006 | 0.022 ± 0.001 |
 
-The column for ν₃ needs only that both ways around are alike for neutrinos. It also says that muon and tau have equal shares in ν₃. Measured are 0.53 and 0.44, with errors of about 0.02. The other two columns need the further assumption. All shares in the electron are off by less than 0.04, but for ν₂ this is more than six times the error. The pattern is known as tri-bimaximal mixing.
+The simplest case is known as tri-bimaximal mixing. No share is off by more than 0.04, but this is more than six times the error for ν₂ and forty times for ν₃. So it is wrong. What is left if only the two ends can be exchanged is the column for ν₁. It is off by 2.6 times the error in the fit used here, and by 1.4 times in another (Barger 2026).
 
-This reason for the mixing needs neutrinos that are their own antiparticles. If they are not, they would be sorted with the sense like everything else, and leptons would mix no more than quarks. Experiments are looking for this, so here the guess can fail.
+The two thirds count the perspectives. With n corners that are all alike the share would be n / (2(n − 1)). This is 3/4 for three, 2/3 for four and 5/8 for five.
+
+Two things follow that can be tested.
+
+- ν₂ and ν₃ share the last third of the electron. So sin²θ₁₂ has to be 1 − 2/(3 cos²θ₁₃) = 0.318. Measured is 0.303 ± 0.006. The experiment JUNO expects an error of less than 0.002 after six years, and this should decide it.
+- Muon and tau have equal shares in ν₁, a sixth each. This fixes the phase δ, which says how neutrinos and antineutrinos differ when they change into each other. It has to be about 282 degrees, or 78, and between 255 and 293, or 67 and 105, for all values that are allowed for θ₂₃. Measured is 194 with an error of about 20, and at three times the error everything from 133 to 352 is allowed.
+
+This reason for the mixing needs neutrinos that are their own antiparticles. If they are not, they would be sorted with the sense like everything else, and leptons would mix no more than quarks. What experiments can say about this is described in [[the-same-from-both-ends]].
 
 **Masses.** Let the direct way enter with a number α, and the two ways around with β and its conjugate. For particles sorted with the sense the three sums are three numbers, and any three numbers can be written like this. So nothing is predicted. But the charged leptons show a regularity that Koide found. If the sums are the square roots of the masses, both ways around together weigh as much as the direct way, 2|β|² = α², so each of them half as much. The measured ratio is 0.99999 ± 0.00002. For d, s and b it is 1.24, for u, c and t 1.66. If all three ways counted alike it would be 2, and only one of the three particles would have a mass.
 
@@ -81,7 +114,7 @@ For the electron the two ways around cancel the direct way up to four percent. T
 ## What this does not settle
 
 - **The masses.** Nothing here says why the ratio is 1 for the charged leptons. A factor of one half does occur in the geometry, because half of each space is the line. But leptons start on the line, and there the three spaces agree completely. So this is no reason yet.
-- **The neutrinos.** That the direct way does not mix with the ways around singles out one of the three others for the neutrinos, while for everything else the three are alike. It could be the one who is at home in my own space, because a weak turn exchanges the two other spaces. This is not worked out. Where the deviations come from is open, and likewise why quarks mix at all.
+- **The neutrinos.** For everything that has a charge the three others are alike, and for the neutrinos the first of them counts as the other end. It could be the one who is at home in my own space, because a weak turn exchanges the two other spaces. This is not worked out. Against the rows of the table ν₂ and ν₃ are turned into each other by 14.9 degrees. Nothing here gives this angle. It is also open why quarks mix at all.
 - **No force between the generations.** In [[a-space-of-ones-own]] the forces are what I cannot tell. I cannot tell the three others apart either, but no force is known that turns one generation into another. A reason could be that they are three perspectives, and not three directions of one. This is not worked out.
 - **Three others who are alike and know each other** are assumed. The [[outline]] takes everything else together as the other side of one boundary.
 
@@ -91,26 +124,34 @@ Manogue and Dray (1999) take the three spaces around a line as three generations
 
 Models in which every generation has its own colour, and links between them leave one colour for all, exist (Bordone and others 2018).
 
-The pattern for the leptons is from Harrison, Perkins and Scott (2002). They also start from a circular form for the charged leptons and from an exchange of two for the neutrinos, and they leave open why it is this way round and not the other. Here the charge would be the reason. The way around the line, together with the changes of sign that leave one of the three spaces in place, forms the group of rotations of a tetrahedron. It is called A₄, and many models of the mixing of leptons are built on it (Altarelli and Feruglio 2010).
+The simplest pattern for the leptons is from Harrison, Perkins and Scott (2002). They also start from a circular form for the charged leptons and from an exchange of two for the neutrinos, and they leave open why it is this way round and not the other. Here the charge would be the reason. The way around the line, together with the changes of sign that leave one of the three spaces in place, forms the group of rotations of a tetrahedron. It is called A₄, and many models of the mixing of leptons are built on it (Altarelli and Feruglio 2010).
+
+All exchanges of four things form the group S₄. Lam (2008) argues that it is the symmetry behind the simplest pattern. Here the four things would be me and three others. The weaker condition is known as well, under the name TM1 (Albright and Rodejohann 2009). Zhang (2026) finds it still compatible with the first result of JUNO. Barger (2026) adds an angle of 15 degrees between ν₂ and ν₃. The pattern with 0.045 is from de Adelhart Toorop, Feruglio and Hagedorn (2011). What was not found in what was read is the picture of the four corners: the electron as the one who looks against the rest, and the two thirds as a count of perspectives.
 
 The regularity in the masses is from Koide (1983). Brannen (2010) obtains the circular form with the ratio 1 from paths among three perpendicular directions of spin. A table with the direct way on the diagonal, and between every two of the three spaces a step in the third, is an element of the exceptional Jordan algebra, with which Singh (2025) describes the three generations.
 
 ## What is checked
 
-The script `scripts/direct_or_through_another.py` recomputes what is hidden from me for one, two and three others, with and without maps between them; the third of a turn; the single spacetime; that the three ways have the same charges; the group of the tetrahedron; and the comparison with the measured values. It needs only Python and `scripts/hidden_from_below.py` in the same folder, and it runs in less than a second. Eighteen errors were put into copies of it on purpose, one at a time, and the checks noticed each of them. There are no proofs in Lean for this note.
+The script `scripts/direct_or_through_another.py` recomputes what is hidden from me for one, two and three others, with and without maps between them; the third of a turn; the single spacetime; that the three ways have the same charges; the group of the tetrahedron; the three ways at the four corners and what the exchange of the two ends leaves; the numbers for the whole Fano plane; and the comparison with the measured values. It needs only Python and `scripts/hidden_from_below.py` in the same folder, and it runs in about a second. Twenty-nine errors were put into copies of it on purpose, one at a time, and the checks noticed each of them. There are no proofs in Lean for this note.
 
 ## References
 
 *How far each was read is noted. "Not read" means cited for a well-known result.*
 
+- de Adelhart Toorop, R., Feruglio, F. and Hagedorn, C. (2011). Discrete flavour symmetries in light of T2K. *Physics Letters B* 703, 447-451. [doi:10.1016/j.physletb.2011.08.013](https://doi.org/10.1016/j.physletb.2011.08.013). Only the abstract and excerpts were read.
+- Abusleme, A. and others, JUNO Collaboration (2022). Sub-percent precision measurement of neutrino oscillation parameters with JUNO. *Chinese Physics C* 46, 123001. [doi:10.1088/1674-1137/ac8bc9](https://doi.org/10.1088/1674-1137/ac8bc9). Only the abstract was read.
+- Albright, C. H. and Rodejohann, W. (2009). Comparing trimaximal mixing and its variants with deviations from tri-bimaximal mixing. *European Physical Journal C* 62, 599-608. [doi:10.1140/epjc/s10052-009-1074-3](https://doi.org/10.1140/epjc/s10052-009-1074-3). Not read.
 - Altarelli, G. and Feruglio, F. (2010). Discrete flavor symmetries and models of neutrino mixing. *Reviews of Modern Physics* 82, 2701-2729. [doi:10.1103/RevModPhys.82.2701](https://doi.org/10.1103/RevModPhys.82.2701). Not read.
 - Antusch, S., Hinze, K. and Saad, S. (2025). Updated running quark and lepton parameters at various scales. [arXiv:2510.01312](https://arxiv.org/abs/2510.01312). Only the values for the quarks at the mass of the Z boson were used.
+- Barger, V. (2026). π/12 model: Trimaximal first-column lepton mixing with charged-lepton μ–τ breaking. *Physical Review D* 114, 073002. [doi:10.1103/fyx3-zvg4](https://doi.org/10.1103/fyx3-zvg4). Only excerpts were read.
 - Beccaria, M. and others (2026). Global fit analysis of neutrino oscillations in the JUNO era. [arXiv:2612.18488](https://arxiv.org/abs/2612.18488). Only the table of results was used.
 - Bordone, M., Cornella, C., Fuentes-Martín, J. and Isidori, G. (2018). A three-site gauge model for flavor hierarchies and flavor anomalies. *Physics Letters B* 779, 317-323. [doi:10.1016/j.physletb.2018.02.011](https://doi.org/10.1016/j.physletb.2018.02.011). Only excerpts were read.
 - Brannen, C. (2010). Spin path integrals and generations. *Foundations of Physics* 40, 1681-1699. [doi:10.1007/s10701-010-9465-8](https://doi.org/10.1007/s10701-010-9465-8). Not read in full.
 - Gresnigt, N. (2026). Sedenions, Clifford algebras, and three fermion generations: a focused review. *Fortschritte der Physik* 74, e70161. [doi:10.1002/prop.70161](https://doi.org/10.1002/prop.70161). Not read in full, as [arXiv:2609.10569](https://arxiv.org/abs/2609.10569).
 - Harrison, P. F., Perkins, D. H. and Scott, W. G. (2002). Tri-bimaximal mixing and the neutrino oscillation data. *Physics Letters B* 530, 167-173. [doi:10.1016/S0370-2693(02)01336-9](https://doi.org/10.1016/S0370-2693%2802%2901336-9). Not read in full.
 - Koide, Y. (1983). New view of quark and lepton mass hierarchy. *Physical Review D* 28, 252-254. [doi:10.1103/PhysRevD.28.252](https://doi.org/10.1103/PhysRevD.28.252). Not read.
+- Lam, C. S. (2008). Determining horizontal symmetry from neutrino mixing. *Physical Review Letters* 101, 121602. [doi:10.1103/PhysRevLett.101.121602](https://doi.org/10.1103/PhysRevLett.101.121602). Only excerpts were read.
 - Manogue, C. A. and Dray, T. (1999). Dimensional reduction. *Modern Physics Letters A* 14, 99-103. [doi:10.1142/S0217732399000134](https://doi.org/10.1142/S0217732399000134). Not read in full.
 - Navas, S. and others, Particle Data Group (2024). Review of particle physics. *Physical Review D* 110, 030001. [doi:10.1103/PhysRevD.110.030001](https://doi.org/10.1103/PhysRevD.110.030001). Not read. For the masses of the charged leptons.
 - Singh, T. P. (2025). Fermion mass ratios from the exceptional Jordan algebra. [arXiv:2508.10131](https://arxiv.org/abs/2508.10131). Not read in full. Later versions have another title.
+- Zhang, D. (2026). Trimaximal mixing patterns meet the first JUNO result. *Physical Review D* 113, 055035. [doi:10.1103/t3w7-y9r3](https://doi.org/10.1103/t3w7-y9r3). Only excerpts were read, as [arXiv:2511.15654](https://arxiv.org/abs/2511.15654).
