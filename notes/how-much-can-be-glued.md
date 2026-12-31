@@ -83,7 +83,7 @@ A relation that loses nothing can therefore hold up to three yes/no distinctions
 | 3 | 8 | free grouping | one exchange on the one way, two on the other |
 | 4 | 16 | not possible | two regroupings on the one way, three on the other |
 
-*Reading.* What is given up at each step is where the contradiction goes. It is first in the sign of a triangle, then in the order, then in the grouping. With four distinctions nothing is left that could take it up.
+*Reading.* What is given up at each step is where the contradiction goes. It is first in the sign of a triangle, then in the order, then in the grouping. With four distinctions nothing is left that could take it up. [[one-after-another]] has a formula for this, in which each difference is the one before it, taken on what lies outside.
 
 ## Gluing from one place
 

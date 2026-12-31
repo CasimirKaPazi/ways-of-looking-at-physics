@@ -6,12 +6,12 @@
 
 The ladder from the real numbers to the octonions counts perspectives. One has nothing between itself and others: ℝ. Two have one relation: ℂ. Three have a triangle: ℍ. A triangle has three sides, and so a space has three directions. Four have a tetrahedron: 𝕆. Two of its faces are two spaces, and the edge where they meet is the line they have in common.
 
-Up to three perspectives, two things can be had together: nothing is lost when relations are combined, and it does not matter how they are grouped. With four one has to choose.
+Up to three perspectives, two things can be had together: nothing is lost when relations are combined, and it does not matter how they are grouped. With four the two come apart.
 
 - **Nothing is lost.** Then the four have the octonions between them. All four are alike, but what fits together depends on the place one looks from.
 - **The grouping is free.** Let relations without a common member not disturb each other. Then the four fall apart into worlds that know nothing of each other, unless one of them stands apart from the three others. If one does, what they have between them are the rotations and boosts of a spacetime with three dimensions of space and one of time.
 
-In [[hidden-from-below]] the first is the relation itself, and the second is what is seen of it.
+In [[hidden-from-below]] the first is the relation itself, and the second is what is seen of it. [[one-after-another]] shows that both come from one demand. The first holds for single relations, and the second for chains of them.
 
 ## What perspectives have between them
 
@@ -94,7 +94,7 @@ There are only two rules in which all perspectives are alike.
 
 If something may be lost, the second rule goes on with any number of perspectives. After ℍ come two copies of ℍ, and then tables of quaternions, of complex and of real numbers. With eight more perspectives the same kinds return. This is Bott periodicity, and the eight can be seen by counting: the number of values with the square 1, less those with the square −1, is the real part of (1 + i)ⁿ. With every further perspective (1 + i)ⁿ turns by an eighth of a full turn.
 
-So the ladder and the period of eight answer one question under two demands. They agree up to three perspectives and part at the fourth.
+So the ladder and the period of eight answer one question, once for single relations and once for chains of them ([[one-after-another]]). They agree up to three perspectives and part at the fourth.
 
 ## One has to stand apart
 
@@ -125,6 +125,7 @@ In [[hidden-from-below]] the square −1 is the mark of a rotation, and the squa
 
 | | Nothing is lost | The grouping is free |
 |---|---|---|
+| Holds for | a single relation | a chain of them |
 | Numbers | 𝕆 | ℂ ⊗ ℍ |
 | The four | all are alike | one stands apart |
 | What fits together | depends on the place | is the same from every place |
@@ -137,9 +138,8 @@ Both occur in [[hidden-from-below]]. A relation holds eight values at each end, 
 
 ## What this does not settle
 
-- **Why four.** Four is the least number with which two perspectives can each have a space and something in common. Nothing here says that there are not more. With three or with five perspectives nobody has to stand apart.
-- **The conditions.** That a perspective is one whole is part of what the [[outline]] means by the word. Here it is asked of four together. That relations without a common member do not notice each other is a further assumption. In the octonions it does not hold, because there the order matters for them too.
-- **Where the two demands come from.** They are put side by side here. In [[hidden-from-below]] the second belongs to steps and the first to what the steps act on. Whether one reason leads to both is open.
+- **Why four.** Four is the least number with which two perspectives can each have a space and something in common, and the largest with which nothing is lost ([[one-after-another]]). Both are asked for here, and neither is derived. With three or with five perspectives nobody has to stand apart.
+- **The conditions.** That a perspective is one whole is part of what the [[outline]] means by the word. Here it is asked of four together. That relations without a common member do not notice each other is a further assumption. In the octonions it does not hold, because there the order matters for them too. In [[one-after-another]] another condition takes its place, that everybody stands at one of the ends of what is between two perspectives.
 - **The names.** Which corner is me and which is you is a way to read the table of the octonions. The rule does not prefer it.
 
 ## Relation to other work

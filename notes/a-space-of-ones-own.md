@@ -100,6 +100,8 @@ So electric charge says whether two answers agree, the one to "is it in mine?" a
 
 Every mixture of the sixteen is a relation as well. The right-handed neutrino is the relation that is on the line at both ends. It says that there is a line between us, and nothing else.
 
+[[one-after-another]] tells the sixteen apart in another way. There are three ways from one of the two others to the other: directly, through me and through you. At each end either they agree, or one of them stands out.
+
 ## Where your space lies
 
 In [[hidden-from-below]] the Higgs field is a marked direction φ outside my space. Together with the line it spans a second space, which has only the line in common with mine. *Reading.* This is where your space lies, as seen from my end.
@@ -133,7 +135,7 @@ For you everything is the other way round. You see the three directions of your 
 
 *Proof.* Steps at different ends can be exchanged. So a(iψ) + i(aψ) = a(ψb) + i(ψi) = (aψ)b + (iψ)i = (ψi)b + (ψb)i. Two steps at one end, taken in both orders and added up, give −2 times the cosine of the angle between them. On the left this is the part of a along the line, on the right the part of b. For the converse one example is enough, because the turns that leave the line alone lead from it to all others. In the example the common relations have 16 dimensions *(computed)*. ∎
 
-So we agree on the speed along the line. What is left over is equally large for both of us, because both steps have length one. But it is divided into motion and mass by one's own space. If the two tables are laid on top of each other and a and b are taken to be the same motion, the four parts return:
+So we agree on the speed along the line. It is one number, the degree to which my step along the line and yours come to the same ([[one-after-another]]). What is left over is equally large for both of us, because both steps have length one. But it is divided into motion and mass by one's own space. If the two tables are laid on top of each other and a and b are taken to be the same motion, the four parts return:
 
 | A motion | is for me | is for you |
 |---|---|---|
