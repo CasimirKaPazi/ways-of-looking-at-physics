@@ -161,7 +161,7 @@ That nothing is lost among four says the same as that regrouping is free among t
 - **The ends.** That steps can be taken at both ends of what stands between two perspectives is the picture of [[hidden-from-below]]. That each of the four takes its step at one end, and not a part of it at each, is assumed.
 - **No fact for all.** This is where these notes start from, and nothing here shows that it has to be so. It is asked only of questions that are made of known steps. Electric charge is the same for everyone who looks. It involves the way through you, so the condition does not speak about it.
 - **How things change.** The velocity is defined for every ψ, but nothing is said about how one ψ turns into another. The equation of free motion is still assumed.
-- **The mark.** There is a reason that there is one, but none for its length, and so none for the masses.
+- **The mark.** There is a reason that there is one, but none for its length, and so none for the masses. [[what-stands-between]] reads a mass as the angle by which a single look comes out wrong. This says what the length means, but not how large it is.
 
 ## Relation to other work
 

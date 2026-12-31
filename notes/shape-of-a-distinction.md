@@ -145,7 +145,7 @@ Note finally what this formulation does *not* require. The state assigns exact n
 
 The structure described here is scale-free, and this is what keeps it from being a foundation. A distinction carries no intrinsic size; the fibration structure of a sphere is the same at any radius. There is no privileged scale at which it is really located.
 
-What varies is therefore not the structure's intensity but its *scale relative to the resolution of the boundary that relates to it*. A hole is topological and admits no degrees: it is there or it is not. There is no such thing as a faint hole. What admits degrees is whether it is resolved.
+What varies is therefore not the structure's intensity but its *scale relative to the resolution of the boundary that relates to it*. A hole is topological and admits no degrees: it is there or it is not. There is no such thing as a faint hole. What admits degrees is whether it is resolved. For directions this is worked out in [[what-stands-between]]. Someone who looks in too few of them sees no hole, or a wrong one.
 
 So the weakening of a distinction is always a shrinking, and it goes two ways. Elementary particles supply the clearest illustration of both, and the two cases are worth separating because they are easy to conflate.
 
