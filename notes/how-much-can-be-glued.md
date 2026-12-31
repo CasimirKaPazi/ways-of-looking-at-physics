@@ -95,7 +95,7 @@ The direct way from the first to the third and the way through the second are th
 
 > 1 − ½ |(xy)z − x(yz)|².
 
-For three independent units this is −1, a complete contradiction. The same comes out if one starts from any other of the four. So with eight values there can be **four perspectives, each of which fits together with the three others and finds that these three contradict each other**. Whatever the signs of the six relations are, the number of contradicting triangles is odd. Which triangle contradicts depends on the place from which the four are glued.
+For three independent units this is −1, a complete contradiction. The same comes out if one starts from any other of the four. So with eight values there can be **four perspectives, each of which fits together with the three others and finds that these three contradict each other**. Whatever the signs of the six relations are, the number of contradicting triangles is odd. Which triangle contradicts depends on the place from which the four are glued. The eight values are just what four perspectives have between them ([[four-perspectives]]).
 
 In the voting project, four claims on the faces of a tetrahedron of which any three can be met and never all four are called the Liar of the sphere ([More than Loops](https://github.com/CasimirKaPazi/contextuality-voting-paradox/blob/main/notes/loops/more-than-loops.md), Section 2). With up to four values such claims cannot be met. Relations with eight values meet them.
 
@@ -174,8 +174,8 @@ The proofs of the four limits by counting changes of sign, the statements on fou
 
 ## What is open
 
-- The step from votes to this definition. [[from-votes-to-relations]] leads from the rankings of three alternatives to relations with four values. Eight are needed if each perspective is to have a space of its own ([[a-space-of-ones-own]]). How they could come from votes is open.
-- What happens if something may be lost. Most gluing loses something. How little has to be lost with more than eight values is not treated here.
+- The step from votes to this definition. [[from-votes-to-relations]] leads from the rankings of three alternatives to relations with four values. Eight are needed if each perspective is to have a space of its own ([[a-space-of-ones-own]]), and four perspectives have eight between them. Votes and relations then differ in one sign, whether the way back is the same as the way there or its opposite ([[four-perspectives]]).
+- What happens if something may be lost. Most gluing loses something. How little has to be lost with more than eight values is not treated here. If the grouping is to stay free instead, any number of perspectives is possible, and with four of them one has to stand apart like time ([[four-perspectives]]).
 - Relations that hold different numbers of values, as between perspectives that resolve differently. The third relation then needs a certain minimum. A bound for it is due to Hopf and Stiefel, and the question as a whole is open (see Zhang and Zhu 2026).
 - More than three distinctions without loss. Triangles are not enough for this. The contradiction would have to sit on something that relates triangles to each other. Whether this leads into the tower of relations of the [[outline]] is open.
 - Fields. The amount by which small loops fail to close, added up over a lattice, is the quantity from which fields are calculated there (Wilson 1974). With two values this gives electromagnetism, and with four values the kind of field that belongs to the weak force. A field would then be gluing that fails by degree. With eight values the closing of a larger loop depends on how it is filled with triangles, so this does not simply carry over.

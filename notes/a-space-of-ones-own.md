@@ -53,6 +53,8 @@ These are the four corners of the tetralemma. The README of this project names t
 
 Multiplication respects the four parts. A step in mine times a step in yours leads into neither. Neither times mine leads into yours, neither times yours leads into mine, and each of them times itself leads back to the line. So the corners combine like the elements of Klein's group of four, with *both* as the one that changes nothing. Together with the line, neither is a space as well. It does not have to be added, because it comes from the other two.
 
+[[four-perspectives]] says what lies in the four parts. Let the corners of a tetrahedron be me, you and two others. Then *mine* holds my relations to the two others, *yours* holds yours, and the line is how the two others relate.
+
 So there are three spaces at right angles around a line, and a fourth does not fit. All other spaces around the line are mixtures of these three. The hidden turns move them into each other without my noticing, and so they show what I cannot tell.
 
 At most seven spaces can all stand to each other in this way, with one line for every two of them and right angles otherwise. They are the seven lines of the Fano plane. Each of them has three directions, and shares each with two others.
@@ -73,7 +75,7 @@ At most seven spaces can all stand to each other in this way, with one line for 
 
 All of this uses one rule, the way in which relations multiply. It is the same for all spaces. The turns that keep it form the group G₂, and for them all directions are alike. So the common rule knows of no time. A time comes in only when two spaces are compared, and then it is the line that these two share.
 
-Every two of the seven spaces share a line. Three of them need not. Of the 35 ways to choose three, 7 have one line common to all. In the other 28 every two share a line, but each pair a different one. *Reading.* Time belongs to a pair. It is no part of what all have in common, and there need not be one that holds for all.
+Every two of the seven spaces share a line. Three of them need not. Of the 35 ways to choose three, 7 have one line common to all. In the other 28 every two share a line, but each pair a different one. These are three faces of a tetrahedron ([[four-perspectives]]). *Reading.* Time belongs to a pair. It is no part of what all have in common, and there need not be one that holds for all.
 
 The two larger forces come out of the same rule step by step. G₂ has 14 dimensions. If the line is held fixed, 8 are left, and this is the strong force. If my space is held fixed as well, 3 are left, and this is the weak force. If a direction of your space is held fixed too, nothing is left.
 
